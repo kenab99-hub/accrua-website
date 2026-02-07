@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua QuickBooks Import - Switch from QuickBooks in minutes. Import your chart of accounts, customers, vendors, and transactions automatically.">
+    <title>QuickBooks Import - Accrua | Easy Migration from QuickBooks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .import-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 40px 0; }
+        .import-step { background: var(--bg-light); border-radius: 12px; padding: 24px; text-align: center; }
+        .step-number { width: 48px; height: 48px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; margin: 0 auto 16px; }
+        .import-step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .import-step p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .data-types { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .data-type { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .data-type h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+        .data-type p { font-size: 14px; color: var(--text-medium); margin: 0; }
+        .checkmark { color: var(--secondary); }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .import-steps, .data-types { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">📥</div>
+        <h1>QuickBooks Import</h1>
+        <p>Tired of QuickBooks? Bring your data with you. Import your chart of accounts, customers, vendors, and transactions - all automatically mapped and ready to go.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Switch Without Starting Over</h2>
+        <p>The biggest barrier to switching accounting software is your existing data. Years of transactions, carefully organized accounts, all your customer and vendor information. Accrua's QuickBooks import lets you bring it all with you.</p>
+
+        <div class="import-steps">
+            <div class="import-step">
+                <div class="step-number">1</div>
+                <h3>Export from QB</h3>
+                <p>Export your data from QuickBooks as CSV or IIF files</p>
+            </div>
+            <div class="import-step">
+                <div class="step-number">2</div>
+                <h3>Upload to Accrua</h3>
+                <p>Drop your files into the import wizard</p>
+            </div>
+            <div class="import-step">
+                <div class="step-number">3</div>
+                <h3>Map & Import</h3>
+                <p>Auto-mapping handles most fields. Review and import.</p>
+            </div>
+        </div>
+
+        <h2>What Gets Imported</h2>
+        <div class="data-types">
+            <div class="data-type">
+                <h3><span class="checkmark">✓</span> Chart of Accounts</h3>
+                <p>All your accounts with numbers, names, types, and hierarchies. Sub-accounts preserved.</p>
+            </div>
+            <div class="data-type">
+                <h3><span class="checkmark">✓</span> Customers</h3>
+                <p>Names, addresses, contact info, and payment terms. Customer history available for reference.</p>
+            </div>
+            <div class="data-type">
+                <h3><span class="checkmark">✓</span> Vendors</h3>
+                <p>Supplier information, addresses, and contact details. Ready for bill entry.</p>
+            </div>
+            <div class="data-type">
+                <h3><span class="checkmark">✓</span> Transactions</h3>
+                <p>Journal entries, invoices, payments - your full transaction history.</p>
+            </div>
+        </div>
+
+        <h2>Smart Auto-Mapping</h2>
+        <p>Accrua recognizes QuickBooks account types and maps them automatically. Assets, Liabilities, Equity, Income, Expenses - each gets assigned to the correct category. Review the mapping before import, adjust if needed, then import with confidence.</p>
+
+        <h2>Common Questions</h2>
+
+        <h3 style="font-size: 18px; margin: 24px 0 8px;">How long does import take?</h3>
+        <p>Most imports complete in under 5 minutes. Large files with thousands of transactions may take longer.</p>
+
+        <h3 style="font-size: 18px; margin: 24px 0 8px;">Will my account numbers be preserved?</h3>
+        <p>Yes. Account numbers from QuickBooks are imported as-is. You can adjust them afterward if needed.</p>
+
+        <h3 style="font-size: 18px; margin: 24px 0 8px;">What QuickBooks versions are supported?</h3>
+        <p>Any version that can export to CSV or IIF format - QuickBooks Desktop (all editions), QuickBooks Online, and QuickBooks for Mac.</p>
+
+        <h3 style="font-size: 18px; margin: 24px 0 8px;">Can I import partial data?</h3>
+        <p>Yes. Import just your chart of accounts, or just customers, or any combination you need.</p>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Make the Switch?</h2>
+        <p>Start your free 30-day trial. QuickBooks import included in all plans.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">See All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

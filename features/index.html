@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Features - Professional accounting, invoicing, payments, multi-currency, time tracking, and more. All included with 12-year price lock.">
+    <meta name="keywords" content="accounting features, invoicing software, payment processing, multi-currency, time tracking, financial reports">
+    <title>Features - Accrua | Professional Accounting Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #3b82f6;
+            --secondary: #059669;
+            --accent: #f59e0b;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background: var(--bg-white);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            padding: 0 24px;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-dark);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            background: var(--bg-light);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 140px 24px 80px;
+            background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-white) 100%);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: var(--text-medium);
+            max-width: 700px;
+            margin: 0 auto 32px;
+        }
+
+        /* Feature Categories */
+        .feature-categories {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .category {
+            margin-bottom: 80px;
+        }
+
+        .category-header {
+            margin-bottom: 40px;
+        }
+
+        .category-header h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .category-header p {
+            font-size: 18px;
+            color: var(--text-medium);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .feature-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+            transition: all 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .feature-card:hover {
+            border-color: var(--primary-light);
+            box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .feature-card .icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-bottom: 16px;
+        }
+
+        .feature-card .icon.blue { background: rgba(37, 99, 235, 0.1); }
+        .feature-card .icon.green { background: rgba(5, 150, 105, 0.1); }
+        .feature-card .icon.orange { background: rgba(245, 158, 11, 0.1); }
+        .feature-card .icon.purple { background: rgba(139, 92, 246, 0.1); }
+        .feature-card .icon.pink { background: rgba(236, 72, 153, 0.1); }
+        .feature-card .icon.teal { background: rgba(20, 184, 166, 0.1); }
+
+        .feature-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: var(--text-medium);
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .feature-card .learn-more {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .feature-card:hover .learn-more {
+            gap: 8px;
+        }
+
+        /* Quick Stats */
+        .quick-stats {
+            background: var(--primary);
+            color: white;
+            padding: 60px 24px;
+        }
+
+        .stats-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item .number {
+            font-size: 48px;
+            font-weight: 800;
+            display: block;
+        }
+
+        .stat-item .label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 24px;
+            text-align: center;
+            background: var(--bg-light);
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            color: var(--text-medium);
+            margin-bottom: 32px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        .btn-large {
+            padding: 16px 32px;
+            font-size: 17px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 24px 32px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+            margin-top: 12px;
+        }
+
+        .footer-column h4 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: rgba(255,255,255,0.5);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 24px;
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/compare/">Compare</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/login" class="btn btn-outline">Sign In</a>
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Every Feature Your Business Needs</h1>
+        <p>Professional accounting tools without the professional price tag. Core features in every plan, with advanced tools as you grow.</p>
+    </section>
+
+    <!-- Feature Categories -->
+    <div class="feature-categories">
+
+        <!-- Core Accounting -->
+        <section class="category">
+            <div class="category-header">
+                <h2>Core Accounting</h2>
+                <p>Professional double-entry bookkeeping that keeps your books CPA-ready.</p>
+            </div>
+            <div class="features-grid">
+                <a href="/features/accounting.html" class="feature-card">
+                    <div class="icon blue">📒</div>
+                    <h3>Double-Entry Bookkeeping</h3>
+                    <p>Full double-entry accounting with debits and credits. Every transaction balanced automatically.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/chart-of-accounts.html" class="feature-card">
+                    <div class="icon blue">📋</div>
+                    <h3>Chart of Accounts</h3>
+                    <p>Pre-built chart of accounts ready to use, or customize to match your business structure.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/bank-reconciliation.html" class="feature-card">
+                    <div class="icon blue">🏦</div>
+                    <h3>Bank Reconciliation</h3>
+                    <p>Import bank statements and match transactions. Catch discrepancies before they become problems.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/journal-entries.html" class="feature-card">
+                    <div class="icon blue">📝</div>
+                    <h3>Journal Entries</h3>
+                    <p>Record adjusting entries, accruals, and complex transactions with full audit trail.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Get Paid -->
+        <section class="category">
+            <div class="category-header">
+                <h2>Get Paid Faster</h2>
+                <p>Create professional invoices and accept payments your way.</p>
+            </div>
+            <div class="features-grid">
+                <a href="/features/invoicing.html" class="feature-card">
+                    <div class="icon green">📄</div>
+                    <h3>Invoice Center</h3>
+                    <p>Create professional invoices in seconds. Track status, send reminders, and get paid faster.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/payments.html" class="feature-card">
+                    <div class="icon green">💳</div>
+                    <h3>Payment Processing</h3>
+                    <p>Accept credit cards through Stripe. Or record checks, cash, ACH - however your customers pay.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/multi-currency.html" class="feature-card">
+                    <div class="icon green">🌍</div>
+                    <h3>Multi-Currency</h3>
+                    <p>Invoice in 15+ currencies with automatic exchange rates. Go global without complexity.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/recurring-billing.html" class="feature-card">
+                    <div class="icon green">🔄</div>
+                    <h3>Recurring Billing</h3>
+                    <p>Set up subscription billing. Invoices generate and send automatically on schedule.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/customer-portal.html" class="feature-card">
+                    <div class="icon green">🖥️</div>
+                    <h3>Customer Portal</h3>
+                    <p>Give customers self-service access to view invoices, make payments, and download receipts.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Track Time & Expenses -->
+        <section class="category">
+            <div class="category-header">
+                <h2>Track Time & Expenses</h2>
+                <p>Capture every billable hour and business expense accurately.</p>
+            </div>
+            <div class="features-grid">
+                <a href="/features/time-tracking.html" class="feature-card">
+                    <div class="icon orange">⏱️</div>
+                    <h3>Time Tracking</h3>
+                    <p>Track billable hours with built-in timers. Convert time entries to invoices in one click.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/bills-expenses.html" class="feature-card">
+                    <div class="icon orange">🧾</div>
+                    <h3>Bills & Expenses</h3>
+                    <p>Record expenses and bills. Track what you owe vendors and manage accounts payable.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/inventory.html" class="feature-card">
+                    <div class="icon orange">📦</div>
+                    <h3>Inventory Management</h3>
+                    <p>Track stock levels, set reorder points, and manage product costs automatically.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/memorized-transactions.html" class="feature-card">
+                    <div class="icon orange">🔁</div>
+                    <h3>Memorized Transactions</h3>
+                    <p>Save recurring transactions as templates. Monthly rent, utilities, subscriptions - one click to record.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Reports & Insights -->
+        <section class="category">
+            <div class="category-header">
+                <h2>Reports & Insights</h2>
+                <p>Understand your business with real-time financial reports.</p>
+            </div>
+            <div class="features-grid">
+                <a href="/features/reports.html" class="feature-card">
+                    <div class="icon purple">📊</div>
+                    <h3>Financial Reports</h3>
+                    <p>Income Statement, Balance Sheet, Cash Flow, Trial Balance - all the reports your accountant needs.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/dashboard.html" class="feature-card">
+                    <div class="icon purple">📈</div>
+                    <h3>Real-Time Dashboard</h3>
+                    <p>See your financial health at a glance. Revenue, expenses, outstanding invoices, cash position.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/custom-reports.html" class="feature-card">
+                    <div class="icon purple">🔧</div>
+                    <h3>Custom Reports</h3>
+                    <p>Build custom reports with the metrics that matter to your business. Export to Excel or PDF.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Business Management -->
+        <section class="category">
+            <div class="category-header">
+                <h2>Business Management</h2>
+                <p>Tools to manage customers, vendors, and multiple companies.</p>
+            </div>
+            <div class="features-grid">
+                <a href="/features/multi-company.html" class="feature-card">
+                    <div class="icon pink">🏢</div>
+                    <h3>Multi-Company</h3>
+                    <p>Manage multiple businesses from one account. LLC, rental property, side hustle - all in one place.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/customers.html" class="feature-card">
+                    <div class="icon pink">👥</div>
+                    <h3>Customer Management</h3>
+                    <p>Track customer info, payment history, and outstanding balances. Build better relationships.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/vendors.html" class="feature-card">
+                    <div class="icon pink">🤝</div>
+                    <h3>Vendor Management</h3>
+                    <p>Keep vendor details organized. Track what you owe and payment terms.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/user-roles.html" class="feature-card">
+                    <div class="icon pink">🔐</div>
+                    <h3>User Roles & Permissions</h3>
+                    <p>Admin, Manager, Accountant, Bookkeeper, Viewer - control who sees and does what.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- For Accountants -->
+        <section class="category">
+            <div class="category-header">
+                <h2>For Accountants & Bookkeepers</h2>
+                <p>Professional tools to serve your clients efficiently.</p>
+            </div>
+            <div class="features-grid">
+                <a href="/features/accountant-tools.html" class="feature-card">
+                    <div class="icon teal">👨‍💼</div>
+                    <h3>Accountant Tools</h3>
+                    <p>Adjusting entry templates, working trial balance, year-end close - everything pros need.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/quickbooks-import.html" class="feature-card">
+                    <div class="icon teal">📥</div>
+                    <h3>QuickBooks Import</h3>
+                    <p>Migrate from QuickBooks easily. Import chart of accounts, customers, vendors, and transactions.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+                <a href="/features/backup-security.html" class="feature-card">
+                    <div class="icon teal">💾</div>
+                    <h3>Backup & Security</h3>
+                    <p>Create backups anytime. Restore to any point. Your data protected and recoverable.</p>
+                    <span class="learn-more">Learn more →</span>
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="number">23+</span>
+                <span class="label">Built-in Features</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">15+</span>
+                <span class="label">Currencies</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">12</span>
+                <span class="label">Year Price Lock</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">$299</span>
+                <span class="label">Starting Annual Price</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <h2>Ready to Try Accrua?</h2>
+        <p>Start your free 30-day trial. No credit card required. All features included.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" style="color: white;">Accrua</a>
+                    <p>Professional accounting software with a 12-year price lock. Desktop app you control, access from any device.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="/features/">Features</a></li>
+                        <li><a href="/pricing.html">Pricing</a></li>
+                        <li><a href="/download.html">Download</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Compare</h4>
+                    <ul>
+                        <li><a href="/compare/vs-quickbooks.html">vs QuickBooks</a></li>
+                        <li><a href="/compare/vs-xero.html">vs Xero</a></li>
+                        <li><a href="/compare/vs-wave.html">vs Wave</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/docs/">Documentation</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/legal/privacy.html">Privacy</a></li>
+                        <li><a href="/legal/terms.html">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Accrua. All rights reserved. | accrua.app
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

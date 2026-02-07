@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Customer Management - Track contacts, balances, and history. Everything you need to manage client relationships.">
+    <title>Customer Management - Accrua | Client Tracking & History</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+        .content-section ul { margin: 20px 0 20px 24px; }
+        .content-section li { font-size: 16px; color: var(--text-medium); margin-bottom: 12px; line-height: 1.7; }
+
+        .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .feature-box { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .feature-box h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .feature-box p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .feature-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/compare/">Compare</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">👥</div>
+        <h1>Customer Management</h1>
+        <p>Keep track of everyone you do business with. Contact info, balances, transaction history - all in one place.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Know Your Customers</h2>
+        <p>Your customers are the lifeblood of your business. Accrua helps you keep track of every detail - from basic contact information to complete transaction history. See who owes you money, who your best customers are, and never lose track of important details.</p>
+
+        <p>Every customer record connects to their invoices, payments, and transaction history. One click shows you everything you need to know about any customer relationship.</p>
+
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Complete Contact Records</h3>
+                <p>Store names, addresses, phone numbers, emails, and custom fields. Everything you need in one place.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Balance Tracking</h3>
+                <p>See what each customer owes at a glance. Outstanding invoices, overdue amounts, and payment history.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Transaction History</h3>
+                <p>Every invoice, payment, and credit memo linked to the customer. Complete financial relationship history.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Quick Actions</h3>
+                <p>Create invoices, record payments, or send statements directly from the customer record.</p>
+            </div>
+        </div>
+
+        <h2>Customer Information Fields</h2>
+        <ul>
+            <li><strong>Basic Info:</strong> Company name, contact name, email, phone</li>
+            <li><strong>Addresses:</strong> Billing address, shipping address (can be different)</li>
+            <li><strong>Financial:</strong> Payment terms, credit limit, tax exempt status</li>
+            <li><strong>Notes:</strong> Internal notes and custom fields for your reference</li>
+            <li><strong>Balances:</strong> Current balance, overdue amount, lifetime value</li>
+        </ul>
+
+        <h2>Powerful Features</h2>
+        <ul>
+            <li><strong>Search & Filter:</strong> Find customers instantly by name, email, or balance</li>
+            <li><strong>Customer Statements:</strong> Generate professional statements showing all activity</li>
+            <li><strong>Aging Reports:</strong> See who's 30, 60, 90+ days overdue</li>
+            <li><strong>Import Customers:</strong> Bring in your customer list from QuickBooks or Excel</li>
+            <li><strong>Inactive Customers:</strong> Hide customers you no longer work with</li>
+            <li><strong>Duplicate Detection:</strong> Avoid creating duplicate customer records</li>
+        </ul>
+    </section>
+
+    <section class="cta-section">
+        <h2>Start Managing Customers Better</h2>
+        <p>Free 30-day trial with unlimited customers. No credit card required.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">View All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

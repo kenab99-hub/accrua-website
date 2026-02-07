@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Recurring Billing - Automate subscription invoices. Set it once, get paid on schedule. Perfect for retainers and recurring services.">
+    <title>Recurring Billing - Accrua | Automate Subscription Invoices</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .frequency-options { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 40px 0; }
+        .frequency { background: var(--bg-light); border-radius: 12px; padding: 20px; text-align: center; }
+        .frequency h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+        .frequency p { font-size: 13px; color: var(--text-light); margin: 0; }
+
+        .use-cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .use-case { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .use-case h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .use-case p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .plan-note { background: #fef3c7; border-radius: 8px; padding: 16px; margin: 20px 0; font-size: 14px; color: #92400e; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .frequency-options, .use-cases { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">🔄</div>
+        <h1>Recurring Billing</h1>
+        <p>Set up once, get paid automatically. Create recurring invoices for subscriptions, retainers, and ongoing services. Never forget to bill a client again.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Automate Your Billing</h2>
+        <p>Monthly retainers, quarterly maintenance contracts, annual subscriptions - if it repeats, automate it. Accrua generates invoices on your schedule, so you can focus on delivering value instead of chasing paperwork.</p>
+
+        <div class="plan-note">
+            <strong>Note:</strong> Recurring billing is available on Pro plan ($540/year) and higher.
+        </div>
+
+        <div class="frequency-options">
+            <div class="frequency">
+                <h3>Weekly</h3>
+                <p>Every 7 days</p>
+            </div>
+            <div class="frequency">
+                <h3>Monthly</h3>
+                <p>Same day each month</p>
+            </div>
+            <div class="frequency">
+                <h3>Quarterly</h3>
+                <p>Every 3 months</p>
+            </div>
+            <div class="frequency">
+                <h3>Annually</h3>
+                <p>Once per year</p>
+            </div>
+        </div>
+
+        <h2>How It Works</h2>
+        <p>Create a recurring invoice template with:</p>
+        <ul style="margin: 20px 0 20px 24px;">
+            <li style="margin-bottom: 12px;"><strong>Customer</strong> - Who gets billed</li>
+            <li style="margin-bottom: 12px;"><strong>Amount</strong> - Fixed or variable line items</li>
+            <li style="margin-bottom: 12px;"><strong>Frequency</strong> - How often to bill</li>
+            <li style="margin-bottom: 12px;"><strong>Start date</strong> - When billing begins</li>
+            <li style="margin-bottom: 12px;"><strong>End date</strong> - Optional, for fixed-term contracts</li>
+        </ul>
+        <p>Accrua generates invoices automatically on schedule. Review and send, or set to auto-send. Pair with Stripe payment processing for true hands-off billing.</p>
+
+        <h2>Perfect For</h2>
+        <div class="use-cases">
+            <div class="use-case">
+                <h3>SaaS Companies</h3>
+                <p>Bill monthly or annual subscriptions. Handle upgrades and downgrades. Track MRR and churn.</p>
+            </div>
+            <div class="use-case">
+                <h3>Consultants</h3>
+                <p>Monthly retainer agreements. Bill the same amount automatically, every month.</p>
+            </div>
+            <div class="use-case">
+                <h3>Property Management</h3>
+                <p>Monthly rent invoices. Annual maintenance fees. Recurring utility pass-throughs.</p>
+            </div>
+            <div class="use-case">
+                <h3>Service Businesses</h3>
+                <p>Recurring maintenance contracts. Monthly cleaning services. Weekly lawn care.</p>
+            </div>
+        </div>
+
+        <h2>Flexible Scheduling</h2>
+        <p>Bill on the 1st of the month, the 15th, or the last day. Bill weekly on Mondays. Bill quarterly on the first of January, April, July, October. You choose the schedule that works for your business and your clients.</p>
+
+        <h2>Revenue Forecasting</h2>
+        <p>See your scheduled recurring revenue. Know exactly how much will be invoiced next month, next quarter, next year. Plan your cash flow with confidence.</p>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Automate Billing?</h2>
+        <p>Start your free 30-day trial. Recurring billing included in Pro plan and higher.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

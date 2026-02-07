@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Inventory Management - Track products, manage stock levels, automatic COGS calculations. Know what you have and what it's worth.">
+    <title>Inventory Management - Accrua | Track Products & Stock</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .feature-box { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .feature-box h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .feature-box p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .plan-note { background: #fef3c7; border-radius: 8px; padding: 16px; margin: 20px 0; font-size: 14px; color: #92400e; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .feature-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">📦</div>
+        <h1>Inventory Management</h1>
+        <p>Track products, monitor stock levels, and calculate cost of goods sold automatically. Know what you have, what it's worth, and when to reorder.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Inventory That Integrates with Accounting</h2>
+        <p>Most small business inventory tools don't talk to accounting. Accrua is different - inventory and accounting are one system. When you sell a product, inventory decreases and COGS is calculated automatically. No manual journal entries, no reconciliation headaches.</p>
+
+        <div class="plan-note">
+            <strong>Note:</strong> Inventory management is available on Pro plan ($540/year) and higher.
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Product Catalog</h3>
+                <p>Create products with SKU, description, cost, and selling price. Organize with categories. Track everything you sell.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Stock Tracking</h3>
+                <p>Real-time quantity on hand. Automatic updates when you invoice or receive goods. Always know what's in stock.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Reorder Alerts</h3>
+                <p>Set minimum stock levels. Get notified when inventory drops below threshold. Never run out of bestsellers.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Cost of Goods Sold</h3>
+                <p>Automatic COGS calculation using average cost method. Accurate gross profit on every sale.</p>
+            </div>
+        </div>
+
+        <h2>How It Works</h2>
+        <p>Add products to your catalog with cost and selling price. When you create an invoice with inventory items, Accrua automatically:</p>
+        <ul style="margin: 20px 0 20px 24px;">
+            <li style="margin-bottom: 12px;">Decreases quantity on hand</li>
+            <li style="margin-bottom: 12px;">Calculates cost of goods sold</li>
+            <li style="margin-bottom: 12px;">Records the accounting entries</li>
+            <li style="margin-bottom: 12px;">Updates inventory valuation</li>
+        </ul>
+
+        <h2>Inventory Valuation</h2>
+        <p>Know the total value of your inventory at any time. Accrua uses weighted average cost for accurate valuation. Run inventory reports to see value by product, category, or total.</p>
+
+        <h2>Stock Adjustments</h2>
+        <p>Physical count doesn't match the system? Record adjustments with reason codes. Track shrinkage, damage, and write-offs. Maintain audit trail of all inventory changes.</p>
+
+        <h2>Perfect For</h2>
+        <ul style="margin: 20px 0 20px 24px;">
+            <li style="margin-bottom: 12px;"><strong>Retail stores</strong> - Track products on shelves and in storage</li>
+            <li style="margin-bottom: 12px;"><strong>Online sellers</strong> - Manage e-commerce inventory</li>
+            <li style="margin-bottom: 12px;"><strong>Wholesalers</strong> - Track bulk goods and reorder points</li>
+            <li style="margin-bottom: 12px;"><strong>Service + product businesses</strong> - Sell both services and physical items</li>
+        </ul>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Track Inventory?</h2>
+        <p>Start your free 30-day trial. Inventory included in Pro plan and higher.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

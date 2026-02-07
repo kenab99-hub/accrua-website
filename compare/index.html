@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compare Accrua to QuickBooks, Xero, and Wave. See why businesses are switching to affordable accounting software with a 12-year price lock.">
+    <title>Compare Accounting Software - Accrua vs QuickBooks, Xero, Wave</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .compare-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; max-width: 1000px; margin: 0 auto; padding: 0 24px 80px; }
+        .compare-card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 32px; text-align: center; transition: all 0.3s; }
+        .compare-card:hover { border-color: var(--primary); box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1); transform: translateY(-4px); }
+        .compare-card .vs { font-size: 14px; color: var(--text-light); margin-bottom: 8px; }
+        .compare-card h2 { font-size: 24px; font-weight: 700; margin-bottom: 12px; }
+        .compare-card .savings { background: var(--secondary); color: white; padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: 600; display: inline-block; margin-bottom: 16px; }
+        .compare-card p { font-size: 14px; color: var(--text-medium); margin-bottom: 20px; }
+        .compare-card a { display: inline-flex; align-items: center; gap: 4px; color: var(--primary); font-weight: 600; text-decoration: none; }
+        .compare-card a:hover { gap: 8px; }
+
+        .summary-section { padding: 80px 24px; background: var(--bg-light); }
+        .summary-container { max-width: 1000px; margin: 0 auto; }
+        .summary-container h2 { font-size: 32px; font-weight: 700; text-align: center; margin-bottom: 40px; }
+        .summary-table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; }
+        .summary-table th, .summary-table td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--border); }
+        .summary-table th { font-weight: 600; background: var(--primary); color: white; }
+        .summary-table th:first-child { width: 25%; }
+        .summary-table tr:last-child td { border-bottom: none; }
+        .summary-table .highlight { background: rgba(37, 99, 235, 0.05); font-weight: 600; }
+
+        .cta-section { padding: 80px 24px; text-align: center; }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .compare-cards { grid-template-columns: 1fr; } .summary-table { font-size: 14px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/compare/" class="active">Compare</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Compare Accounting Software</h1>
+        <p>See how Accrua stacks up against QuickBooks, Xero, and Wave. Same features, fraction of the cost, plus a 12-year price lock.</p>
+    </section>
+
+    <div class="compare-cards">
+        <div class="compare-card">
+            <div class="vs">Accrua vs</div>
+            <h2>QuickBooks</h2>
+            <div class="savings">Save up to $1,500/year</div>
+            <p>All the features of QuickBooks Online Plus at a fraction of the price. Desktop app with 12-year price lock.</p>
+            <a href="/compare/vs-quickbooks.html">See full comparison →</a>
+        </div>
+        <div class="compare-card">
+            <div class="vs">Accrua vs</div>
+            <h2>Xero</h2>
+            <div class="savings">Save up to $480/year</div>
+            <p>Same professional features without Xero's invoice limits. Multi-company included in one subscription.</p>
+            <a href="/compare/vs-xero.html">See full comparison →</a>
+        </div>
+        <div class="compare-card">
+            <div class="vs">Accrua vs</div>
+            <h2>Wave</h2>
+            <div class="savings">Own your data</div>
+            <p>When "free" isn't really free. Professional features, data privacy, and no ads or upsells.</p>
+            <a href="/compare/vs-wave.html">See full comparison →</a>
+        </div>
+    </div>
+
+    <section class="summary-section">
+        <div class="summary-container">
+            <h2>Quick Comparison</h2>
+            <table class="summary-table">
+                <tr>
+                    <th>Feature</th>
+                    <th>Accrua</th>
+                    <th>QuickBooks</th>
+                    <th>Xero</th>
+                    <th>Wave</th>
+                </tr>
+                <tr class="highlight">
+                    <td>Annual Price</td>
+                    <td><strong>$299</strong></td>
+                    <td>$1,800</td>
+                    <td>$780</td>
+                    <td>$0*</td>
+                </tr>
+                <tr>
+                    <td>Double-Entry Accounting</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Professional Invoicing</td>
+                    <td>Unlimited</td>
+                    <td>Unlimited</td>
+                    <td>Limited (Early)</td>
+                    <td>Unlimited</td>
+                </tr>
+                <tr>
+                    <td>Multi-Currency</td>
+                    <td>15+</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                    <td>Limited</td>
+                </tr>
+                <tr>
+                    <td>Time Tracking</td>
+                    <td>Yes (Pro+)</td>
+                    <td>Extra cost</td>
+                    <td>Extra cost</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>Inventory</td>
+                    <td>Yes (Pro+)</td>
+                    <td>Plus+</td>
+                    <td>Growing+</td>
+                    <td>No</td>
+                </tr>
+                <tr class="highlight">
+                    <td>Desktop App</td>
+                    <td><strong>Yes</strong></td>
+                    <td>No (Cloud)</td>
+                    <td>No (Cloud)</td>
+                    <td>No (Cloud)</td>
+                </tr>
+                <tr class="highlight">
+                    <td>12-Year Price Lock</td>
+                    <td><strong>Yes</strong></td>
+                    <td>No</td>
+                    <td>No</td>
+                    <td>N/A</td>
+                </tr>
+                <tr class="highlight">
+                    <td>Data Ownership</td>
+                    <td><strong>100% Local</strong></td>
+                    <td>Their servers</td>
+                    <td>Their servers</td>
+                    <td>Their servers</td>
+                </tr>
+            </table>
+            <p style="font-size: 12px; color: var(--text-light); margin-top: 16px; text-align: center;">*Wave is free but monetizes through payment processing fees and your data. Prices reflect comparable tiers as of 2025.</p>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Make the Switch?</h2>
+        <p>Start your free 30-day trial. Import from QuickBooks. No credit card required.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

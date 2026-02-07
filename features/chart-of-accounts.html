@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Chart of Accounts - Fully customizable account structure with industry-standard defaults. Organize your finances your way.">
+    <title>Chart of Accounts - Accrua | Customizable Account Structure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+        .content-section ul { margin: 20px 0 20px 24px; }
+        .content-section li { font-size: 16px; color: var(--text-medium); margin-bottom: 12px; line-height: 1.7; }
+
+        .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .feature-box { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .feature-box h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .feature-box p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .feature-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/compare/">Compare</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">📊</div>
+        <h1>Chart of Accounts</h1>
+        <p>A flexible, customizable account structure that adapts to your business. Start with industry-standard defaults or build from scratch.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Your Business, Your Structure</h2>
+        <p>Every business is different. That's why Accrua gives you complete control over your chart of accounts. Start with our professionally-designed default accounts that follow standard accounting conventions, then customize to match exactly how your business operates.</p>
+
+        <p>Whether you're a simple service business with a handful of accounts or a complex operation with hundreds, Accrua scales with you. Add accounts, create sub-accounts, rename anything - your books, your rules.</p>
+
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Industry-Standard Defaults</h3>
+                <p>Pre-configured accounts following GAAP conventions. Assets (1000s), Liabilities (2000s), Equity (3000s), Revenue (4000s), and Expenses (5000s-6000s).</p>
+            </div>
+            <div class="feature-box">
+                <h3>Unlimited Accounts</h3>
+                <p>Create as many accounts as you need. No artificial limits on how detailed your chart of accounts can be.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Sub-Account Hierarchy</h3>
+                <p>Organize accounts into parent-child relationships for detailed tracking while maintaining summary views.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Account Numbering</h3>
+                <p>Automatic account numbering with customizable prefixes. Keep your accounts organized and easy to reference.</p>
+            </div>
+        </div>
+
+        <h2>Account Types Included</h2>
+        <ul>
+            <li><strong>Current Assets:</strong> Cash, checking, savings, accounts receivable, inventory</li>
+            <li><strong>Fixed Assets:</strong> Equipment, vehicles, property, accumulated depreciation</li>
+            <li><strong>Current Liabilities:</strong> Accounts payable, credit cards, sales tax payable</li>
+            <li><strong>Long-term Liabilities:</strong> Loans, mortgages, notes payable</li>
+            <li><strong>Equity:</strong> Owner's equity, retained earnings, owner's draw</li>
+            <li><strong>Revenue:</strong> Sales, service income, other income</li>
+            <li><strong>Cost of Goods Sold:</strong> Materials, labor, shipping costs</li>
+            <li><strong>Expenses:</strong> Rent, utilities, payroll, marketing, and more</li>
+        </ul>
+
+        <h2>Smart Features</h2>
+        <p>Your chart of accounts isn't just a list - it's a powerful organization tool:</p>
+        <ul>
+            <li><strong>Quick Search:</strong> Find any account instantly by name or number</li>
+            <li><strong>Balance Display:</strong> See current balances at a glance</li>
+            <li><strong>Transaction Register:</strong> Click any account to see all transactions</li>
+            <li><strong>Inactive Accounts:</strong> Hide accounts you no longer use without deleting history</li>
+            <li><strong>Import/Export:</strong> Bring in accounts from QuickBooks or export to Excel</li>
+        </ul>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Organize Your Finances?</h2>
+        <p>Start with a professional chart of accounts. Free 30-day trial, no credit card required.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">View All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

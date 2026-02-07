@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Invoice Center - Create professional invoices in seconds. Track payments, send reminders, accept online payments. Get paid faster.">
+    <meta name="keywords" content="invoicing software, create invoices, professional invoices, get paid faster, invoice tracking">
+    <title>Invoice Center - Accrua | Professional Invoicing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #059669;
+            --accent: #f59e0b;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background: var(--bg-white);
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            padding: 0 24px;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .nav-links {
+            display: flex;
+            gap: 36px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 500;
+            font-size: 15px;
+        }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.2s;
+            border: none;
+        }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-primary:hover { background: var(--primary-dark); }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        /* Hero */
+        .hero {
+            padding: 140px 24px 80px;
+            background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-white) 100%);
+        }
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .hero-icon {
+            font-size: 64px;
+            margin-bottom: 24px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 20px;
+            color: var(--text-medium);
+            max-width: 700px;
+            margin: 0 auto 32px;
+        }
+
+        /* Feature Details */
+        .feature-section {
+            padding: 80px 24px;
+        }
+        .feature-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+        .feature-grid.reverse { direction: rtl; }
+        .feature-grid.reverse > * { direction: ltr; }
+        .feature-content h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .feature-content p {
+            font-size: 17px;
+            color: var(--text-medium);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        .feature-list {
+            list-style: none;
+        }
+        .feature-list li {
+            padding: 10px 0;
+            font-size: 15px;
+            color: var(--text-medium);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .feature-list li::before {
+            content: '✓';
+            color: var(--secondary);
+            font-weight: 700;
+        }
+        .feature-visual {
+            background: var(--bg-light);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            color: var(--text-light);
+            font-size: 14px;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Benefits */
+        .benefits-section {
+            padding: 80px 24px;
+            background: var(--bg-light);
+        }
+        .benefits-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .benefits-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .benefit-card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+        }
+        .benefit-card .icon {
+            font-size: 40px;
+            margin-bottom: 16px;
+        }
+        .benefit-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .benefit-card p {
+            font-size: 14px;
+            color: var(--text-medium);
+        }
+
+        /* CTA */
+        .cta-section {
+            padding: 100px 24px;
+            text-align: center;
+        }
+        .cta-section h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+        .cta-section p {
+            font-size: 18px;
+            color: var(--text-medium);
+            margin-bottom: 32px;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 40px 24px;
+            text-align: center;
+        }
+        footer p {
+            font-size: 13px;
+            color: rgba(255,255,255,0.6);
+        }
+        footer a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 32px; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .feature-grid.reverse { direction: ltr; }
+            .benefits-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/login" class="btn btn-outline">Sign In</a>
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-icon">📄</div>
+            <h1>Invoice Center</h1>
+            <p>Create professional invoices in seconds. Track payments. Send reminders. Get paid faster. All without the complexity.</p>
+            <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+        </div>
+    </section>
+
+    <section class="feature-section">
+        <div class="feature-container">
+            <div class="feature-grid">
+                <div class="feature-content">
+                    <h2>Professional Invoices in Seconds</h2>
+                    <p>No design skills needed. Accrua generates clean, professional invoices that make your business look good. Add your logo, customize colors, and send with confidence.</p>
+                    <ul class="feature-list">
+                        <li>Customizable invoice templates</li>
+                        <li>Add your logo and branding</li>
+                        <li>Automatic invoice numbering</li>
+                        <li>Save customer details for repeat billing</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">[Invoice Preview Screenshot]</div>
+            </div>
+
+            <div class="feature-grid reverse">
+                <div class="feature-content">
+                    <h2>Track Every Invoice</h2>
+                    <p>Know exactly where every invoice stands. Draft, sent, viewed, paid, overdue - all visible at a glance. Never lose track of money owed to you.</p>
+                    <ul class="feature-list">
+                        <li>Real-time status tracking</li>
+                        <li>See when customers view invoices</li>
+                        <li>Automatic overdue notifications</li>
+                        <li>Payment history by customer</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">[Invoice Dashboard Screenshot]</div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-content">
+                    <h2>Get Paid Your Way</h2>
+                    <p>Accept credit cards through Stripe, or record manual payments like checks and bank transfers. Your customers, your rules.</p>
+                    <ul class="feature-list">
+                        <li>Online payments via Stripe</li>
+                        <li>Record checks, cash, ACH</li>
+                        <li>Partial payments supported</li>
+                        <li>Payment receipts auto-generated</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">[Payment Options Screenshot]</div>
+            </div>
+
+            <div class="feature-grid reverse">
+                <div class="feature-content">
+                    <h2>Multi-Currency Invoicing</h2>
+                    <p>Work with international clients? Invoice in their currency. 15+ currencies supported with automatic exchange rates. Go global without the headaches.</p>
+                    <ul class="feature-list">
+                        <li>15+ currencies supported</li>
+                        <li>Automatic exchange rates</li>
+                        <li>Per-customer currency settings</li>
+                        <li>Base currency conversion for reports</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">[Multi-Currency Screenshot]</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits-section">
+        <div class="benefits-header">
+            <h2>Why Accrua Invoicing?</h2>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="icon">⚡</div>
+                <h3>Save Time</h3>
+                <p>Create invoices in under 60 seconds. Save customer details for repeat billing.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">💰</div>
+                <h3>Get Paid Faster</h3>
+                <p>Online payments mean customers can pay immediately. No waiting for checks.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">📊</div>
+                <h3>Stay Organized</h3>
+                <p>All invoices in one place. Filter, search, export. Know your numbers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Streamline Your Invoicing?</h2>
+        <p>Start your free 30-day trial. No credit card required.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">See All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

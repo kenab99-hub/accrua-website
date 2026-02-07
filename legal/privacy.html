@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Privacy Policy - How we handle your data. Desktop app means your financial data stays on your computer.">
+    <title>Privacy Policy - Accrua</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.7; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; }
+        .btn-primary { background: var(--primary); color: white; }
+
+        .hero { padding: 140px 24px 40px; background: var(--bg-light); text-align: center; }
+        .hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 12px; }
+        .hero p { font-size: 16px; color: var(--text-medium); }
+
+        .legal-container { max-width: 900px; margin: 0 auto; padding: 40px 24px 100px; }
+        .legal-box { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); }
+
+        .legal-box h2 { font-size: 20px; font-weight: 700; margin: 32px 0 16px; color: var(--text-dark); border-bottom: 2px solid var(--primary); padding-bottom: 8px; }
+        .legal-box h2:first-of-type { margin-top: 0; }
+        .legal-box h3 { font-size: 16px; font-weight: 600; margin: 20px 0 10px; color: var(--text-dark); }
+        .legal-box p { font-size: 14px; color: var(--text-medium); margin-bottom: 12px; }
+        .legal-box ul { margin: 12px 0 12px 20px; }
+        .legal-box li { font-size: 14px; color: var(--text-medium); margin-bottom: 6px; }
+        .legal-box strong { color: var(--text-dark); }
+        .legal-box a { color: var(--primary); }
+
+        .highlight-box { background: var(--bg-light); border-radius: 12px; padding: 20px; margin: 20px 0; border-left: 4px solid var(--primary); }
+        .highlight-box h3 { margin-top: 0; font-size: 16px; }
+        .highlight-box p { margin-bottom: 0; }
+
+        .summary-box { background: #f0fdf4; border-radius: 12px; padding: 24px; margin: 24px 0; border: 1px solid #bbf7d0; }
+        .summary-box h2 { border: none; margin-top: 0; padding-bottom: 0; color: #166534; }
+        .summary-box p, .summary-box li { color: #166534; }
+
+        .last-updated { font-size: 13px; color: var(--text-medium); margin-bottom: 24px; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .legal-box { padding: 24px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Privacy Policy</h1>
+        <p>How we collect, use, and protect your information</p>
+    </section>
+
+    <div class="legal-container">
+        <div class="legal-box">
+            <p class="last-updated"><strong>Last Updated:</strong> November 15, 2025</p>
+
+            <p>Accrua LLC ("we", "us", or "our") operates Accrua desktop accounting software ("Software", "Application"). This Privacy Policy explains how we collect, use, disclose, and protect your information when you use our Software.</p>
+
+            <p><strong>By using Accrua, you agree to the collection and use of information in accordance with this Privacy Policy.</strong></p>
+
+            <div class="highlight-box">
+                <h3>Key Point: Your Financial Data Stays Local</h3>
+                <p>Your financial data is stored <strong>locally on your computer</strong> in a PostgreSQL database. We do NOT have access to this data unless you explicitly share it with us for support purposes.</p>
+            </div>
+
+            <h2>1. Information We Collect</h2>
+
+            <h3>1.1 Information You Provide</h3>
+            <p><strong>Account Information:</strong></p>
+            <ul>
+                <li>Email address (for license activation and support)</li>
+                <li>Name (for license registration)</li>
+                <li>Company name (optional, for license registration)</li>
+                <li>Payment information (processed securely by Stripe - we do NOT store credit card details)</li>
+            </ul>
+
+            <p><strong>Financial Data (Stored Locally):</strong></p>
+            <ul>
+                <li>Chart of accounts</li>
+                <li>Customer and vendor information</li>
+                <li>Transactions and journal entries</li>
+                <li>Invoices and bills</li>
+                <li>Bank account information (for reconciliation features)</li>
+                <li>Reports and custom data</li>
+            </ul>
+
+            <h3>1.2 Automatically Collected Information</h3>
+            <p><strong>Usage Data:</strong></p>
+            <ul>
+                <li>Application version number</li>
+                <li>Operating system type and version</li>
+                <li>License tier and status</li>
+                <li>Feature usage statistics (anonymous)</li>
+                <li>Error logs and crash reports (via Sentry.io)</li>
+                <li>Performance metrics (anonymous)</li>
+            </ul>
+
+            <p><strong>Technical Data:</strong></p>
+            <ul>
+                <li>Hardware fingerprint (for license activation - CPU, motherboard ID)</li>
+                <li>Installation ID (unique identifier for your installation)</li>
+                <li>IP address (during license activation only)</li>
+                <li>Session timestamps (last login, last activity)</li>
+            </ul>
+
+            <h3>1.3 Information We Do NOT Collect</h3>
+            <ul>
+                <li>Your actual financial data (transactions, balances, customer info) - stored locally only</li>
+                <li>Social Security Numbers or Tax IDs</li>
+                <li>Bank account credentials or passwords</li>
+                <li>Credit card information (Stripe handles all payment data)</li>
+                <li>Personal browsing history</li>
+                <li>Location data (GPS)</li>
+            </ul>
+
+            <h2>2. How We Use Your Information</h2>
+
+            <h3>2.1 License Management</h3>
+            <ul>
+                <li>Validate your license key during activation</li>
+                <li>Enforce user and company limits based on your license tier</li>
+                <li>Send expiration warnings and renewal reminders</li>
+                <li>Prevent license fraud and unauthorized use</li>
+            </ul>
+
+            <h3>2.2 Billing & Payments</h3>
+            <ul>
+                <li>Process subscription payments via Stripe</li>
+                <li>Send invoices and receipts</li>
+                <li>Manage refunds and cancellations</li>
+                <li>Update payment methods</li>
+            </ul>
+
+            <h3>2.3 Product Improvement</h3>
+            <ul>
+                <li>Monitor application performance and errors (via Sentry.io)</li>
+                <li>Identify and fix bugs</li>
+                <li>Understand which features are most used</li>
+                <li>Improve user experience</li>
+                <li>Plan future features based on usage patterns</li>
+            </ul>
+
+            <h3>2.4 Customer Support</h3>
+            <ul>
+                <li>Respond to support requests</li>
+                <li>Troubleshoot technical issues</li>
+                <li>Provide product guidance</li>
+                <li>Process refund requests</li>
+            </ul>
+
+            <h3>2.5 Communications</h3>
+            <ul>
+                <li>Send important service announcements (updates, security alerts)</li>
+                <li>Respond to your inquiries</li>
+                <li>Send subscription renewal reminders</li>
+                <li>Notify you of new features (you may opt-out of marketing emails)</li>
+            </ul>
+
+            <h3>2.6 Legal Compliance</h3>
+            <ul>
+                <li>Comply with legal obligations</li>
+                <li>Enforce our Terms of Service</li>
+                <li>Protect against fraud and abuse</li>
+                <li>Respond to legal requests (subpoenas, court orders)</li>
+            </ul>
+
+            <h2>3. Data Storage & Security</h2>
+
+            <h3>3.1 Local Data Storage</h3>
+            <p><strong>Your financial data is stored locally on your computer</strong>, not in the cloud. This includes:</p>
+            <ul>
+                <li>All transactions, accounts, customers, vendors</li>
+                <li>Invoices, bills, and payments</li>
+                <li>Reports and custom data</li>
+            </ul>
+            <p><strong>Location:</strong> PostgreSQL database on your local machine<br>
+            <strong>Backups:</strong> Automatic daily backups to your local Documents folder</p>
+
+            <h3>3.2 Cloud-Based Data (Limited)</h3>
+            <p>We store the following information on our secure servers:</p>
+            <ul>
+                <li>License information (license key, tier, expiration date)</li>
+                <li>License activation records (installation ID, activation date)</li>
+                <li>Email address and company name (for license registration)</li>
+                <li>Payment records (via Stripe - encrypted and PCI-compliant)</li>
+            </ul>
+            <p><strong>Location:</strong> Cloud-hosted PostgreSQL database (encrypted at rest and in transit)</p>
+
+            <h3>3.3 Security Measures</h3>
+            <p>We implement industry-standard security practices:</p>
+            <p><strong>Encryption:</strong></p>
+            <ul>
+                <li>All passwords are encrypted using bcrypt (one-way hashing)</li>
+                <li>Backup files can be optionally encrypted with AES-256-GCM</li>
+                <li>All cloud communication uses TLS/SSL (HTTPS)</li>
+                <li>Payment data is encrypted by Stripe (PCI DSS Level 1 certified)</li>
+            </ul>
+            <p><strong>Access Controls:</strong></p>
+            <ul>
+                <li>Multi-user role-based permissions (Admin, Manager, Accountant, Bookkeeper, Viewer)</li>
+                <li>JWT token authentication for session management</li>
+                <li>Rate limiting to prevent brute-force attacks</li>
+                <li>SQL injection prevention through parameterized queries</li>
+            </ul>
+            <p><strong>Backups:</strong></p>
+            <ul>
+                <li>Automatic daily backups (local storage)</li>
+                <li>30-day retention policy</li>
+                <li>Pre-update safety backups</li>
+                <li>One-click restore functionality</li>
+            </ul>
+
+            <h3>3.4 Data Retention</h3>
+            <ul>
+                <li><strong>Active Accounts:</strong> Data retained for the duration of your subscription</li>
+                <li><strong>Expired Accounts:</strong> Data accessible in read-only mode for 1 year after expiration</li>
+                <li><strong>Canceled Accounts:</strong> Data deleted 1 year after cancellation (you may export beforehand)</li>
+                <li><strong>Backups:</strong> Local backups retained for 30 days, then automatically deleted</li>
+                <li><strong>License Records:</strong> Retained indefinitely for compliance and fraud prevention</li>
+            </ul>
+
+            <h2>4. Data Sharing & Disclosure</h2>
+
+            <h3>4.1 We Do NOT Sell Your Data</h3>
+            <p><strong>We do NOT sell, rent, or trade your personal information to third parties.</strong></p>
+
+            <h3>4.2 Third-Party Service Providers</h3>
+            <p>We share limited information with trusted service providers:</p>
+            <p><strong>Stripe (Payment Processing):</strong></p>
+            <ul>
+                <li>Email address, payment information</li>
+                <li>Purpose: Process subscription payments</li>
+                <li>Privacy Policy: <a href="https://stripe.com/privacy" target="_blank">https://stripe.com/privacy</a></li>
+            </ul>
+            <p><strong>Sentry.io (Error Tracking):</strong></p>
+            <ul>
+                <li>Error logs, stack traces, application version, OS type</li>
+                <li>Purpose: Monitor application errors and performance</li>
+                <li>Privacy Policy: <a href="https://sentry.io/privacy/" target="_blank">https://sentry.io/privacy/</a></li>
+                <li><strong>Note:</strong> We filter out sensitive data (passwords, financial data) before sending to Sentry</li>
+            </ul>
+            <p><strong>Mailgun (Email Delivery - Optional):</strong></p>
+            <ul>
+                <li>Email address (for sending invoices, receipts, notifications)</li>
+                <li>Purpose: Deliver transactional emails</li>
+                <li>Privacy Policy: <a href="https://www.mailgun.com/privacy-policy/" target="_blank">https://www.mailgun.com/privacy-policy/</a></li>
+            </ul>
+
+            <h3>4.3 Legal Requirements</h3>
+            <p>We may disclose your information if required by law:</p>
+            <ul>
+                <li>To comply with a subpoena, court order, or legal process</li>
+                <li>To protect our rights, property, or safety</li>
+                <li>To enforce our Terms of Service</li>
+                <li>To prevent fraud or illegal activity</li>
+                <li>In connection with a merger, acquisition, or sale of assets</li>
+            </ul>
+
+            <h3>4.4 Your Consent</h3>
+            <p>We may share information with your explicit consent for purposes not described in this Privacy Policy.</p>
+
+            <h2>5. Your Rights & Choices</h2>
+
+            <h3>5.1 Access Your Data</h3>
+            <p>You have the right to access all your financial data at any time:</p>
+            <ul>
+                <li>All data is stored locally on your computer</li>
+                <li>Export data in CSV, Excel, or PDF formats (no fees)</li>
+                <li>Request a copy of your license records by emailing privacy@accrua.app</li>
+            </ul>
+
+            <h3>5.2 Correct Your Data</h3>
+            <p>You may update or correct your information:</p>
+            <ul>
+                <li>Update email, company name, and other account details in Settings</li>
+                <li>Edit financial data directly in the application</li>
+                <li>Contact support@accrua.app to update license records</li>
+            </ul>
+
+            <h3>5.3 Delete Your Data</h3>
+            <p>You may request deletion of your data:</p>
+            <ul>
+                <li>Cancel your subscription and request data deletion</li>
+                <li>Uninstall the Software and delete the local database</li>
+                <li>Email privacy@accrua.app to request deletion of cloud-stored license records</li>
+                <li><strong>Note:</strong> We may retain certain records for legal compliance (e.g., payment history for tax purposes)</li>
+            </ul>
+
+            <h3>5.4 Export Your Data</h3>
+            <p>Export your data at any time:</p>
+            <ul>
+                <li><strong>CSV Export:</strong> Chart of accounts, transactions, customers, vendors</li>
+                <li><strong>Excel Export:</strong> Financial reports, invoices, bills</li>
+                <li><strong>PDF Export:</strong> Reports, invoices, receipts</li>
+                <li><strong>Database Backup:</strong> Full PostgreSQL backup (compressed)</li>
+            </ul>
+
+            <h3>5.5 Opt-Out of Marketing Emails</h3>
+            <p>You may opt-out of marketing communications:</p>
+            <ul>
+                <li>Click "Unsubscribe" in any marketing email</li>
+                <li>Update email preferences in Settings</li>
+                <li>Email privacy@accrua.app</li>
+                <li><strong>Note:</strong> You cannot opt-out of essential service emails (license expiration, security alerts)</li>
+            </ul>
+
+            <h3>5.6 Disable Analytics</h3>
+            <p>You may disable anonymous usage analytics:</p>
+            <ul>
+                <li>Go to Settings → Privacy → Disable "Send anonymous usage data"</li>
+                <li><strong>Note:</strong> Error tracking (Sentry) cannot be disabled as it's essential for product stability</li>
+            </ul>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Accrua is not intended for use by children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us at privacy@accrua.app, and we will delete the information.</p>
+
+            <h2>7. International Data Transfers</h2>
+
+            <h3>7.1 Data Location</h3>
+            <ul>
+                <li><strong>Local Data:</strong> Stored on your computer (wherever you are located)</li>
+                <li><strong>Cloud Data:</strong> Stored on servers in the United States</li>
+            </ul>
+
+            <h3>7.2 Cross-Border Transfers</h3>
+            <p>If you are located outside the United States, your license information may be transferred to and processed in the United States. By using Accrua, you consent to this transfer.</p>
+
+            <h3>7.3 EU Users (GDPR Compliance)</h3>
+            <p>If you are in the European Economic Area (EEA), you have additional rights under GDPR:</p>
+            <ul>
+                <li>Right to access your data</li>
+                <li>Right to rectification (correction)</li>
+                <li>Right to erasure ("right to be forgotten")</li>
+                <li>Right to restrict processing</li>
+                <li>Right to data portability</li>
+                <li>Right to object to processing</li>
+                <li>Right to lodge a complaint with a supervisory authority</li>
+            </ul>
+            <p>To exercise these rights, email privacy@accrua.app.</p>
+
+            <h3>7.4 California Residents (CCPA Compliance)</h3>
+            <p>If you are a California resident, you have rights under the California Consumer Privacy Act (CCPA):</p>
+            <ul>
+                <li>Right to know what personal information is collected</li>
+                <li>Right to know if personal information is sold or disclosed</li>
+                <li>Right to say no to the sale of personal information (we do NOT sell data)</li>
+                <li>Right to deletion of personal information</li>
+                <li>Right to non-discrimination for exercising your rights</li>
+            </ul>
+            <p>To exercise these rights, email privacy@accrua.app.</p>
+
+            <h2>8. Cookies & Tracking</h2>
+
+            <h3>8.1 Cookies</h3>
+            <p>Accrua is a desktop application and does NOT use browser cookies. If you access our website or customer portal, we may use cookies for:</p>
+            <ul>
+                <li>Session management (login authentication)</li>
+                <li>Analytics (Google Analytics - anonymous)</li>
+                <li>Preferences (language, theme)</li>
+            </ul>
+
+            <h3>8.2 Do Not Track</h3>
+            <p>Our website respects "Do Not Track" browser signals.</p>
+
+            <h2>9. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any changes by:</p>
+            <ul>
+                <li>Posting the new Privacy Policy on our website</li>
+                <li>Sending an email notification (for material changes)</li>
+                <li>Displaying an in-app notification</li>
+            </ul>
+            <p><strong>Effective Date:</strong> Changes take effect immediately upon posting unless otherwise stated.</p>
+            <p><strong>Your Continued Use:</strong> Continued use of Accrua after changes constitutes acceptance of the updated Privacy Policy.</p>
+
+            <h2>10. Contact Us</h2>
+            <p>If you have questions about this Privacy Policy or how we handle your data, please contact us:</p>
+            <p><strong>Privacy Officer</strong><br>
+            Accrua LLC<br>
+            Email: privacy@accrua.app<br>
+            Address: 7607 Rustle Ridge Court, Fairfax Station, VA<br>
+            Phone: 703-951-7484</p>
+            <p><strong>Data Protection Officer (EU):</strong><br>
+            Email: dpo@accrua.app</p>
+            <p><strong>Response Time:</strong> We will respond to privacy inquiries within 30 days.</p>
+
+            <div class="summary-box">
+                <h2>Summary (TL;DR)</h2>
+                <p><strong>What We Collect:</strong></p>
+                <ul>
+                    <li>Email, name, company name (for license registration)</li>
+                    <li>Payment info (via Stripe - we don't store credit cards)</li>
+                    <li>Error logs and performance data (via Sentry - anonymous)</li>
+                    <li>License activation data (installation ID, hardware fingerprint)</li>
+                </ul>
+                <p><strong>What We DON'T Collect:</strong></p>
+                <ul>
+                    <li>Your financial data (transactions, balances, customer info) - stored locally only</li>
+                    <li>Bank credentials or passwords</li>
+                    <li>Social Security Numbers or Tax IDs</li>
+                </ul>
+                <p><strong>Your Financial Data:</strong></p>
+                <ul>
+                    <li>Stored locally on your computer (PostgreSQL database)</li>
+                    <li>Not uploaded to the cloud</li>
+                    <li>Automatic daily backups to your local Documents folder</li>
+                    <li>Export anytime in CSV, Excel, PDF</li>
+                </ul>
+                <p><strong>Your Rights:</strong></p>
+                <ul>
+                    <li>Access, correct, or delete your data anytime</li>
+                    <li>Export your data in standard formats</li>
+                    <li>Opt-out of marketing emails</li>
+                    <li>Request deletion of cloud-stored license records</li>
+                </ul>
+                <p><strong>Third Parties We Share With:</strong></p>
+                <ul>
+                    <li>Stripe (payments)</li>
+                    <li>Sentry (error tracking)</li>
+                    <li>Mailgun (email delivery)</li>
+                    <li><strong>We do NOT sell your data to anyone</strong></li>
+                </ul>
+            </div>
+
+            <p style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--text-medium);">
+                <strong>Questions?</strong> Email privacy@accrua.app<br><br>
+                © 2025 Accrua LLC. All rights reserved.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/legal/eula.html">EULA</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

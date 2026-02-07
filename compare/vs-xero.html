@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua vs Xero comparison. More features, better price. $299/year vs $780/year. Desktop app with 12-year price lock guarantee.">
+    <title>Accrua vs Xero - Compare Accounting Software</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; --success: #10b981; --danger: #ef4444; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 60px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .savings-banner { background: var(--secondary); color: white; padding: 20px; text-align: center; font-size: 18px; font-weight: 600; }
+        .savings-banner span { font-size: 24px; }
+
+        .content-section { padding: 80px 24px; max-width: 1000px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .comparison-table { width: 100%; border-collapse: collapse; margin: 40px 0; }
+        .comparison-table th, .comparison-table td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--border); }
+        .comparison-table th { font-weight: 600; background: var(--bg-light); }
+        .comparison-table th:first-child { width: 40%; }
+        .comparison-table .check { color: var(--success); font-weight: 700; }
+        .comparison-table .x { color: var(--danger); font-weight: 700; }
+        .comparison-table .highlight { background: rgba(37, 99, 235, 0.05); }
+
+        .price-comparison { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin: 40px 0; }
+        .price-card { background: var(--bg-light); border-radius: 16px; padding: 32px; text-align: center; }
+        .price-card.winner { border: 2px solid var(--secondary); background: rgba(5, 150, 105, 0.05); }
+        .price-card h3 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+        .price-card .price { font-size: 48px; font-weight: 800; color: var(--text-dark); }
+        .price-card .price span { font-size: 18px; font-weight: 500; color: var(--text-medium); }
+        .price-card .details { font-size: 14px; color: var(--text-medium); margin-top: 12px; }
+        .winner-badge { background: var(--secondary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; display: inline-block; margin-bottom: 12px; }
+
+        .reasons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .reason { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .reason h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .reason p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .price-comparison, .reasons { grid-template-columns: 1fr; } .comparison-table { font-size: 14px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/compare/" class="active">Compare</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Accrua vs Xero</h1>
+        <p>Professional accounting features at a better price. Desktop app you control, with a 12-year price lock that Xero doesn't offer.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try Accrua Free</a>
+    </section>
+
+    <div class="savings-banner">
+        Save up to <span>$480/year</span> compared to Xero Growing
+    </div>
+
+    <section class="content-section">
+        <h2>Xero's Good - But Expensive</h2>
+        <p>Xero is a solid accounting platform. Clean interface, good features, reliable service. But their pricing has crept up over the years, and their cheapest plan limits you to 20 invoices per month. Accrua gives you unlimited invoices at a lower price.</p>
+
+        <div class="price-comparison">
+            <div class="price-card winner">
+                <span class="winner-badge">BEST VALUE</span>
+                <h3>Accrua</h3>
+                <div class="price">$299<span>/year</span></div>
+                <div class="details">Basic Plan - Locked for 12 years<br>Unlimited invoices</div>
+            </div>
+            <div class="price-card">
+                <h3>Xero Growing</h3>
+                <div class="price">$780<span>/year</span></div>
+                <div class="details">$65/month<br>Unlimited invoices, limited users</div>
+            </div>
+        </div>
+
+        <h2>Feature Comparison</h2>
+        <table class="comparison-table">
+            <tr>
+                <th>Feature</th>
+                <th>Accrua</th>
+                <th>Xero</th>
+            </tr>
+            <tr class="highlight">
+                <td><strong>Price (Annual)</strong></td>
+                <td><strong>$299</strong></td>
+                <td>$780 (Growing)</td>
+            </tr>
+            <tr>
+                <td>Double-Entry Accounting</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Unlimited Invoices</td>
+                <td class="check">✓</td>
+                <td class="check">✓ (Growing+)</td>
+            </tr>
+            <tr>
+                <td>Bill Tracking</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Bank Reconciliation</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Financial Reports</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Multi-Currency</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Online Payments</td>
+                <td class="check">✓ (Stripe)</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>12-Year Price Lock</strong></td>
+                <td class="check">✓</td>
+                <td class="x">✗</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>Desktop App (Local Data)</strong></td>
+                <td class="check">✓</td>
+                <td class="x">✗ (Cloud only)</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>Unlimited Devices</strong></td>
+                <td class="check">✓</td>
+                <td class="x">✗</td>
+            </tr>
+            <tr>
+                <td>Multi-Company (Same Account)</td>
+                <td class="check">✓ (Pro+)</td>
+                <td class="x">✗ (Separate subscriptions)</td>
+            </tr>
+        </table>
+
+        <h2>Why Choose Accrua Over Xero</h2>
+        <div class="reasons">
+            <div class="reason">
+                <h3>Your Data, Your Control</h3>
+                <p>Xero stores everything in the cloud. Accrua is a desktop app - your financial data stays on your computer. You decide when and how to back it up.</p>
+            </div>
+            <div class="reason">
+                <h3>Price Stability</h3>
+                <p>Xero's prices have increased multiple times. Our 12-year price lock means your rate stays the same regardless of market conditions.</p>
+            </div>
+            <div class="reason">
+                <h3>Multi-Company Included</h3>
+                <p>With Xero, each company needs a separate subscription. Accrua Pro plan lets you manage unlimited companies from one account.</p>
+            </div>
+            <div class="reason">
+                <h3>No Invoice Limits</h3>
+                <p>Xero Early plan caps you at 20 invoices/month. Accrua has no invoice limits, even on the Basic plan.</p>
+            </div>
+        </div>
+
+        <h2>Xero Does Some Things Better</h2>
+        <p>We'll be honest: Xero has a larger ecosystem of integrations. If you need to connect to specific third-party apps, check if Accrua supports them. Xero also has a mobile app for iOS and Android - Accrua is desktop-focused with mobile browser access.</p>
+
+        <p>But for core accounting, invoicing, and financial reporting? Accrua delivers the same functionality at a significantly lower cost.</p>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Save $480/Year?</h2>
+        <p>Start your free 30-day trial. No credit card required. All features included.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/contact.html">Contact</a></p>
+        <p style="margin-top: 12px; font-size: 11px;">Xero is a registered trademark of Xero Limited. Accrua is not affiliated with Xero.</p>
+    </footer>
+</body>
+</html>

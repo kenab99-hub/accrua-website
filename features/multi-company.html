@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Multi-Company - Manage multiple businesses from one account. LLC, rental property, side hustle - all in one place. No extra subscriptions.">
+    <meta name="keywords" content="multi-company accounting, multiple businesses, manage LLCs, small business accounting">
+    <title>Multi-Company - Accrua | All Your Businesses, One Subscription</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #059669;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+        }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-white) 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .comparison-section { padding: 80px 24px; background: var(--bg-light); }
+        .comparison-container { max-width: 800px; margin: 0 auto; }
+        .comparison-header { text-align: center; margin-bottom: 40px; }
+        .comparison-header h2 { font-size: 32px; font-weight: 700; margin-bottom: 12px; }
+        .comparison-table { width: 100%; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .comparison-table th, .comparison-table td { padding: 20px; text-align: center; border-bottom: 1px solid var(--border); }
+        .comparison-table th { background: var(--text-dark); color: white; font-weight: 600; }
+        .comparison-table th:first-child, .comparison-table td:first-child { text-align: left; }
+        .comparison-table tr:last-child td { border-bottom: none; }
+        .check { color: var(--secondary); font-weight: 700; }
+        .cost { color: #ef4444; font-weight: 600; }
+
+        .feature-section { padding: 80px 24px; }
+        .feature-container { max-width: 1000px; margin: 0 auto; }
+        .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+        .feature-card { background: var(--bg-light); border-radius: 16px; padding: 32px; }
+        .feature-card .icon { font-size: 36px; margin-bottom: 16px; }
+        .feature-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+        .feature-card p { font-size: 15px; color: var(--text-medium); line-height: 1.7; }
+
+        .use-cases { padding: 80px 24px; background: var(--bg-light); }
+        .use-cases-container { max-width: 1000px; margin: 0 auto; }
+        .use-cases-header { text-align: center; margin-bottom: 48px; }
+        .use-cases-header h2 { font-size: 32px; font-weight: 700; }
+        .use-cases-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .use-case { background: white; border-radius: 12px; padding: 24px; text-align: center; }
+        .use-case .icon { font-size: 40px; margin-bottom: 12px; }
+        .use-case h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+        .use-case p { font-size: 14px; color: var(--text-medium); }
+
+        .cta-section { padding: 100px 24px; text-align: center; }
+        .cta-section h2 { font-size: 36px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 32px; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .use-cases-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/login" class="btn btn-outline">Sign In</a>
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">🏢</div>
+        <h1>Multi-Company Management</h1>
+        <p>Manage your LLC, rental property, side hustle, and consulting business - all from one account. No separate subscriptions. No switching apps. Just switch companies.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="comparison-section">
+        <div class="comparison-container">
+            <div class="comparison-header">
+                <h2>The Multi-Company Difference</h2>
+            </div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Managing 3 Companies</th>
+                        <th>Accrua</th>
+                        <th>QuickBooks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Company 1</td>
+                        <td><span class="check">Included ✓</span></td>
+                        <td><span class="cost">$456/year</span></td>
+                    </tr>
+                    <tr>
+                        <td>Company 2</td>
+                        <td><span class="check">Included ✓</span></td>
+                        <td><span class="cost">+$456/year</span></td>
+                    </tr>
+                    <tr>
+                        <td>Company 3</td>
+                        <td><span class="check">Included ✓</span></td>
+                        <td><span class="cost">+$456/year</span></td>
+                    </tr>
+                    <tr style="background: var(--bg-light); font-weight: 700;">
+                        <td>Total Cost (Year 1)</td>
+                        <td style="color: var(--secondary);">$540/year (Pro)</td>
+                        <td style="color: #ef4444;">$1,368/year</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="text-align: center; margin-top: 20px; color: var(--text-light); font-size: 14px;">
+                That's <strong>$828 saved</strong> in year one alone. Over 12 years? <strong>$9,936 saved.</strong>
+            </p>
+            <p style="text-align: center; margin-top: 8px; color: var(--text-light); font-size: 12px;">
+                Multi-company requires Pro plan ($540/year) or higher.
+            </p>
+        </div>
+    </section>
+
+    <section class="feature-section">
+        <div class="feature-container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🔀</div>
+                    <h3>Switch Instantly</h3>
+                    <p>Switch between companies with one click. No logging out. No separate accounts. All your businesses accessible from a single dashboard.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔒</div>
+                    <h3>Complete Separation</h3>
+                    <p>Each company has its own chart of accounts, customers, vendors, and transactions. Books stay clean and separate for tax time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">👥</div>
+                    <h3>Flexible User Access</h3>
+                    <p>Assign different users to different companies. Your bookkeeper for the LLC, your partner for the side hustle. Control who sees what.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Per-Company Reports</h3>
+                    <p>Generate income statements, balance sheets, and tax reports for each company individually. Tax prep made simple.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-cases">
+        <div class="use-cases-container">
+            <div class="use-cases-header">
+                <h2>Perfect For</h2>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case">
+                    <div class="icon">🏠</div>
+                    <h3>Rental Properties</h3>
+                    <p>Track each property as a separate company. Clear P&L for each investment.</p>
+                </div>
+                <div class="use-case">
+                    <div class="icon">💼</div>
+                    <h3>Multiple LLCs</h3>
+                    <p>Keep each entity's books separate for liability protection and tax purposes.</p>
+                </div>
+                <div class="use-case">
+                    <div class="icon">🎨</div>
+                    <h3>Side Businesses</h3>
+                    <p>Main business + consulting + Etsy shop? Manage all three effortlessly.</p>
+                </div>
+                <div class="use-case">
+                    <div class="icon">👨‍💼</div>
+                    <h3>Accountants</h3>
+                    <p>Manage multiple clients from one login. Professional and efficient.</p>
+                </div>
+                <div class="use-case">
+                    <div class="icon">👥</div>
+                    <h3>Family Businesses</h3>
+                    <p>His business, her business, the family LLC. All organized together.</p>
+                </div>
+                <div class="use-case">
+                    <div class="icon">🚀</div>
+                    <h3>Serial Entrepreneurs</h3>
+                    <p>Launch new ventures without new software subscriptions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Simplify Your Multi-Business Life?</h2>
+        <p>Multi-company is included in all plans. Start your free 30-day trial today.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

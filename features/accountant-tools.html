@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Accountant Tools - Manage multiple clients from one dashboard. White-label options, client management, and CPA-ready reporting.">
+    <title>Accountant Tools - Accrua | Multi-Client Practice Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .feature-box { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .feature-box h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .feature-box p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .tier-comparison { background: var(--bg-light); border-radius: 16px; padding: 32px; margin: 40px 0; }
+        .tier-comparison h3 { font-size: 22px; font-weight: 700; margin-bottom: 20px; text-align: center; }
+        .tier-table { width: 100%; border-collapse: collapse; }
+        .tier-table th, .tier-table td { padding: 12px; text-align: left; border-bottom: 1px solid var(--border); }
+        .tier-table th { font-weight: 600; color: var(--text-dark); }
+        .tier-table td { color: var(--text-medium); font-size: 14px; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .feature-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">👔</div>
+        <h1>Accountant Tools</h1>
+        <p>Built for CPAs, bookkeepers, and accounting firms. Manage multiple clients, generate professional reports, and optionally white-label the entire experience.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Your Practice, Streamlined</h2>
+        <p>Managing client books shouldn't mean juggling multiple logins and separate systems. Accrua gives you a unified dashboard to see all your clients at a glance, switch between companies instantly, and deliver the reports your clients expect.</p>
+
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Client Dashboard</h3>
+                <p>See all clients in one view. Quick health indicators, outstanding tasks, and financial snapshots.</p>
+            </div>
+            <div class="feature-box">
+                <h3>One-Click Switching</h3>
+                <p>Jump between client companies instantly. No logging out and back in. No separate databases.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Role-Based Access</h3>
+                <p>Give staff access to specific clients. Control who sees what with granular permissions.</p>
+            </div>
+            <div class="feature-box">
+                <h3>CPA-Ready Reports</h3>
+                <p>Financial statements formatted for professional presentation. Export to PDF or Excel.</p>
+            </div>
+        </div>
+
+        <h2>White-Label Option</h2>
+        <p>With Accountant Enterprise ($1,680/year), remove Accrua branding entirely. Add your firm's logo, colors, and domain. Your clients see your brand, not ours. Perfect for firms that want to offer bookkeeping software as part of their service.</p>
+
+        <div class="tier-comparison">
+            <h3>Accountant Plans Comparison</h3>
+            <table class="tier-table">
+                <tr>
+                    <th>Feature</th>
+                    <th>Accountant Pro ($780/yr)</th>
+                    <th>Accountant Enterprise ($1,680/yr)</th>
+                </tr>
+                <tr>
+                    <td>Unlimited Companies</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Client Dashboard</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>All Advanced Features</td>
+                    <td>Yes</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Users Included</td>
+                    <td>1 user</td>
+                    <td>Unlimited users</td>
+                </tr>
+                <tr>
+                    <td>White-Label Branding</td>
+                    <td>No</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>Custom Domain</td>
+                    <td>No</td>
+                    <td>Yes</td>
+                </tr>
+            </table>
+        </div>
+
+        <h2>Perfect For</h2>
+        <ul style="margin: 20px 0 20px 24px;">
+            <li style="margin-bottom: 12px;"><strong>CPA Firms</strong> - Manage client books year-round, not just at tax time</li>
+            <li style="margin-bottom: 12px;"><strong>Bookkeeping Services</strong> - Handle multiple clients efficiently from one system</li>
+            <li style="margin-bottom: 12px;"><strong>Virtual CFOs</strong> - Provide real-time financial visibility to clients</li>
+            <li style="margin-bottom: 12px;"><strong>Business Consultants</strong> - Include bookkeeping as part of your service offering</li>
+        </ul>
+
+        <h2>Client Collaboration</h2>
+        <p>Give clients their own login with limited access. They can view reports, add transactions for your review, and see their financial health. You stay in control of the books while keeping clients informed.</p>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Scale Your Practice?</h2>
+        <p>Start your free 30-day trial. Full accountant tools included.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

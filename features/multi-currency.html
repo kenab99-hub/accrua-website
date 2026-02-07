@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Multi-Currency - Invoice in 15+ currencies with automatic exchange rates. Go global without complexity.">
+    <meta name="keywords" content="multi-currency accounting, international invoicing, exchange rates, global business accounting">
+    <title>Multi-Currency - Accrua | Global Business Made Simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #059669;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+        }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-white) 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .currencies-section { padding: 80px 24px; }
+        .currencies-container { max-width: 1000px; margin: 0 auto; text-align: center; }
+        .currencies-header h2 { font-size: 32px; font-weight: 700; margin-bottom: 16px; }
+        .currencies-header p { font-size: 17px; color: var(--text-medium); margin-bottom: 40px; }
+        .currency-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .currency-item { background: var(--bg-light); border-radius: 12px; padding: 20px 16px; }
+        .currency-item .symbol { font-size: 24px; font-weight: 700; color: var(--primary); }
+        .currency-item .name { font-size: 13px; color: var(--text-medium); margin-top: 4px; }
+
+        .feature-section { padding: 80px 24px; background: var(--bg-light); }
+        .feature-container { max-width: 1000px; margin: 0 auto; }
+        .feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+        .feature-card { background: white; border-radius: 16px; padding: 32px; }
+        .feature-card .icon { font-size: 36px; margin-bottom: 16px; }
+        .feature-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+        .feature-card p { font-size: 15px; color: var(--text-medium); line-height: 1.7; }
+
+        .cta-section { padding: 100px 24px; text-align: center; }
+        .cta-section h2 { font-size: 36px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 32px; }
+            .currency-grid { grid-template-columns: repeat(3, 1fr); }
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/login" class="btn btn-outline">Sign In</a>
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">🌍</div>
+        <h1>Multi-Currency Support</h1>
+        <p>Invoice customers in their currency. Track expenses globally. Automatic exchange rates keep your books accurate. Go international without the complexity.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="currencies-section">
+        <div class="currencies-container">
+            <div class="currencies-header">
+                <h2>15+ Currencies Supported</h2>
+                <p>From USD to EUR, GBP to JPY - we've got you covered for global commerce.</p>
+            </div>
+            <div class="currency-grid">
+                <div class="currency-item"><div class="symbol">$</div><div class="name">USD</div></div>
+                <div class="currency-item"><div class="symbol">€</div><div class="name">EUR</div></div>
+                <div class="currency-item"><div class="symbol">£</div><div class="name">GBP</div></div>
+                <div class="currency-item"><div class="symbol">C$</div><div class="name">CAD</div></div>
+                <div class="currency-item"><div class="symbol">A$</div><div class="name">AUD</div></div>
+                <div class="currency-item"><div class="symbol">¥</div><div class="name">JPY</div></div>
+                <div class="currency-item"><div class="symbol">Fr</div><div class="name">CHF</div></div>
+                <div class="currency-item"><div class="symbol">¥</div><div class="name">CNY</div></div>
+                <div class="currency-item"><div class="symbol">₹</div><div class="name">INR</div></div>
+                <div class="currency-item"><div class="symbol">$</div><div class="name">MXN</div></div>
+                <div class="currency-item"><div class="symbol">R$</div><div class="name">BRL</div></div>
+                <div class="currency-item"><div class="symbol">R</div><div class="name">ZAR</div></div>
+                <div class="currency-item"><div class="symbol">NZ$</div><div class="name">NZD</div></div>
+                <div class="currency-item"><div class="symbol">S$</div><div class="name">SGD</div></div>
+                <div class="currency-item"><div class="symbol">HK$</div><div class="name">HKD</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-section">
+        <div class="feature-container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🔄</div>
+                    <h3>Automatic Exchange Rates</h3>
+                    <p>Exchange rates update automatically from trusted sources. No manual lookups. No errors. Always accurate for your financial reports.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📄</div>
+                    <h3>Invoice in Any Currency</h3>
+                    <p>Create invoices in your customer's preferred currency. They see prices they understand. You get accurate USD equivalent for your books.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Accurate Financial Reports</h3>
+                    <p>All foreign currency transactions convert to your base currency automatically. Income statements and balance sheets stay accurate.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🏦</div>
+                    <h3>Multi-Currency Bills</h3>
+                    <p>Track bills from international vendors in their currency. Know exactly what you owe and what it costs in your base currency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Go Global?</h2>
+        <p>Multi-currency is included in all plans. Start your free 30-day trial today.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">See All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

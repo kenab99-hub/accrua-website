@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Bank Reconciliation - Match transactions to bank statements in minutes. Catch errors, prevent fraud, keep books accurate.">
+    <title>Bank Reconciliation - Accrua | Match Your Books to the Bank</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 40px 0; }
+        .step { background: var(--bg-light); border-radius: 12px; padding: 24px; text-align: center; }
+        .step-number { width: 48px; height: 48px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; margin: 0 auto 16px; }
+        .step h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .step p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .benefit { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .benefit h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .benefit p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .steps, .benefits { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">🏦</div>
+        <h1>Bank Reconciliation</h1>
+        <p>Match your books to your bank statement in minutes, not hours. Catch discrepancies, prevent errors, and know your cash position is accurate.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>Why Reconcile?</h2>
+        <p>Your bank knows exactly how much money you have. Your books should match. Bank reconciliation catches errors, identifies missing transactions, and prevents fraud. Do it monthly - your accountant will thank you.</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Enter Statement</h3>
+                <p>Input your ending bank balance and statement date</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Match Transactions</h3>
+                <p>Check off transactions that appear on the statement</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Balance</h3>
+                <p>When difference is zero, you're reconciled</p>
+            </div>
+        </div>
+
+        <h2>How It Works</h2>
+        <p>Accrua shows all uncleared transactions for your bank account. As you review your bank statement, check off each transaction that matches. The running difference updates in real-time. When it hits zero, click "Finish Reconciliation" and you're done.</p>
+
+        <h2>What Gets Caught</h2>
+        <div class="benefits">
+            <div class="benefit">
+                <h3>Missing Transactions</h3>
+                <p>Bank fees, automatic payments, or deposits you forgot to record. Reconciliation finds them.</p>
+            </div>
+            <div class="benefit">
+                <h3>Data Entry Errors</h3>
+                <p>Typed $150 instead of $1,500? Transposed digits? The math won't balance until you fix it.</p>
+            </div>
+            <div class="benefit">
+                <h3>Duplicate Entries</h3>
+                <p>Accidentally recorded something twice? Reconciliation makes it obvious.</p>
+            </div>
+            <div class="benefit">
+                <h3>Timing Differences</h3>
+                <p>Checks written but not cashed. Deposits in transit. Track what's outstanding.</p>
+            </div>
+        </div>
+
+        <h2>Reconciliation History</h2>
+        <p>Every completed reconciliation is saved with date, ending balance, and list of cleared transactions. Need to review last month's reconciliation? It's all there. Perfect for audits and year-end review.</p>
+
+        <h2>Multiple Bank Accounts</h2>
+        <p>Reconcile each bank account separately. Checking, savings, credit cards, PayPal - if it has a statement, you can reconcile it. Each account maintains its own reconciliation history.</p>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Balance Your Books?</h2>
+        <p>Start your free 30-day trial. Bank reconciliation included in all plans.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">See All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

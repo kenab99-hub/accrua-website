@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua End User License Agreement (EULA) - Software license terms and conditions for using Accrua accounting software.">
+    <title>End User License Agreement - Accrua</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --border: #e5e7eb; --success: #10b981; --danger: #ef4444; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.7; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; }
+        .btn-primary { background: var(--primary); color: white; }
+
+        .hero { padding: 140px 24px 40px; background: var(--bg-light); text-align: center; }
+        .hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 12px; }
+        .hero p { font-size: 16px; color: var(--text-medium); }
+
+        .legal-container { max-width: 900px; margin: 0 auto; padding: 40px 24px 100px; }
+        .legal-box { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); }
+
+        .legal-box h2 { font-size: 20px; font-weight: 700; margin: 32px 0 16px; color: var(--text-dark); border-bottom: 2px solid var(--primary); padding-bottom: 8px; }
+        .legal-box h2:first-of-type { margin-top: 0; }
+        .legal-box h3 { font-size: 16px; font-weight: 600; margin: 20px 0 10px; color: var(--text-dark); }
+        .legal-box p { font-size: 14px; color: var(--text-medium); margin-bottom: 12px; }
+        .legal-box ul { margin: 12px 0 12px 20px; }
+        .legal-box li { font-size: 14px; color: var(--text-medium); margin-bottom: 6px; }
+        .legal-box strong { color: var(--text-dark); }
+        .legal-box a { color: var(--primary); }
+
+        .highlight-box { background: var(--bg-light); border-radius: 12px; padding: 20px; margin: 20px 0; border-left: 4px solid var(--primary); }
+        .highlight-box h3 { margin-top: 0; font-size: 16px; }
+        .highlight-box p { margin-bottom: 0; }
+
+        .warning-box { background: #fef3c7; border-radius: 12px; padding: 20px; margin: 20px 0; border-left: 4px solid #f59e0b; }
+        .warning-box p { color: #92400e; margin-bottom: 0; }
+
+        .tier-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+        .tier-table th, .tier-table td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; }
+        .tier-table th { background: var(--bg-light); font-weight: 600; }
+
+        .prohibited { color: var(--danger); }
+        .allowed { color: var(--success); }
+
+        .last-updated { font-size: 13px; color: var(--text-medium); margin-bottom: 24px; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .legal-box { padding: 24px; } .tier-table { font-size: 12px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>End User License Agreement</h1>
+        <p>Software license terms for Accrua Desktop Accounting Software</p>
+    </section>
+
+    <div class="legal-container">
+        <div class="legal-box">
+            <p class="last-updated"><strong>Last Updated:</strong> November 15, 2025</p>
+
+            <div class="warning-box">
+                <p><strong>IMPORTANT - READ CAREFULLY:</strong> This End User License Agreement ("EULA", "Agreement") is a legal agreement between you ("Licensee", "You") and Accrua LLC ("Licensor", "We", "Us") for the Accrua software application ("Software").</p>
+            </div>
+
+            <p><strong>BY INSTALLING, COPYING, OR USING THE SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS EULA. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.</strong></p>
+
+            <h2>1. Definitions</h2>
+            <ul>
+                <li><strong>"Software"</strong> means the Accrua desktop accounting application, including all executable files, documentation, updates, and related materials.</li>
+                <li><strong>"License"</strong> means the right to install and use the Software as granted under this Agreement.</li>
+                <li><strong>"License Key"</strong> means the unique alphanumeric code required to activate the Software.</li>
+                <li><strong>"User"</strong> means an individual authorized to access and use the Software under your license.</li>
+                <li><strong>"Company"</strong> means a distinct business entity created within the Software for accounting purposes.</li>
+                <li><strong>"Documentation"</strong> means the user guides, help files, and support materials provided with the Software.</li>
+            </ul>
+
+            <h2>2. License Grant</h2>
+
+            <h3>2.1 Grant of License</h3>
+            <p>Subject to your compliance with this EULA and payment of applicable fees, Licensor grants you a <strong>limited, non-exclusive, non-transferable, revocable license</strong> to:</p>
+            <ul>
+                <li>Install the Software on devices you own or control</li>
+                <li>Use the Software for internal business accounting purposes</li>
+                <li>Create backups for disaster recovery purposes</li>
+                <li>Export your data in standard formats</li>
+            </ul>
+
+            <h3>2.2 License Tiers</h3>
+            <p>The scope of your license depends on the tier purchased:</p>
+            <table class="tier-table">
+                <tr>
+                    <th>Tier</th>
+                    <th>Max Users</th>
+                    <th>Max Companies</th>
+                    <th>Features</th>
+                </tr>
+                <tr>
+                    <td><strong>Trial</strong></td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>Full features (30 days)</td>
+                </tr>
+                <tr>
+                    <td><strong>Basic</strong></td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>Core accounting</td>
+                </tr>
+                <tr>
+                    <td><strong>Professional</strong></td>
+                    <td>1</td>
+                    <td>Unlimited</td>
+                    <td>Multi-company management</td>
+                </tr>
+                <tr>
+                    <td><strong>Accountant</strong></td>
+                    <td>1</td>
+                    <td>Unlimited</td>
+                    <td>Accountant tools + client management</td>
+                </tr>
+                <tr>
+                    <td><strong>Enterprise</strong></td>
+                    <td>Unlimited</td>
+                    <td>Unlimited</td>
+                    <td>Multi-user collaboration + consolidation</td>
+                </tr>
+            </table>
+
+            <h3>2.3 Installation Rights</h3>
+            <ul>
+                <li><strong>Trial/Basic/Professional/Accountant:</strong> One (1) installation per license</li>
+                <li><strong>Enterprise:</strong> Installations for authorized users as specified in your license agreement</li>
+                <li>You may transfer the Software to a new device if the previous installation is permanently removed</li>
+            </ul>
+
+            <h3>2.4 Updates and Upgrades</h3>
+            <ul>
+                <li><strong>Updates</strong> (bug fixes, security patches): Included free with active subscription</li>
+                <li><strong>Upgrades</strong> (new features, major versions): Included free with active subscription</li>
+                <li><strong>Automatic Updates:</strong> The Software may automatically download and install updates</li>
+                <li><strong>Pre-Update Backups:</strong> The Software creates automatic backups before major updates</li>
+            </ul>
+
+            <h2>3. License Restrictions</h2>
+
+            <h3>3.1 Prohibited Uses</h3>
+            <p>You may NOT:</p>
+
+            <p><strong>Distribution:</strong></p>
+            <ul>
+                <li class="prohibited">Copy, distribute, or share the Software with third parties</li>
+                <li class="prohibited">Rent, lease, lend, sell, or sublicense the Software</li>
+                <li class="prohibited">Provide the Software as a service (SaaS) to third parties</li>
+                <li class="prohibited">Bundle the Software with other products</li>
+            </ul>
+
+            <p><strong>Modification:</strong></p>
+            <ul>
+                <li class="prohibited">Modify, adapt, translate, or create derivative works of the Software</li>
+                <li class="prohibited">Reverse engineer, decompile, or disassemble the Software</li>
+                <li class="prohibited">Remove, alter, or obscure any proprietary notices (copyright, trademark)</li>
+            </ul>
+
+            <p><strong>Misuse:</strong></p>
+            <ul>
+                <li class="prohibited">Use the Software for illegal purposes</li>
+                <li class="prohibited">Bypass or circumvent license activation mechanisms</li>
+                <li class="prohibited">Share your License Key with unauthorized users</li>
+                <li class="prohibited">Use the Software in high-risk environments (medical, aviation, nuclear, etc.)</li>
+                <li class="prohibited">Use the Software to violate third-party rights</li>
+            </ul>
+
+            <p><strong>User/Company Limits:</strong></p>
+            <ul>
+                <li class="prohibited">Exceed the maximum number of users allowed by your license tier</li>
+                <li class="prohibited">Exceed the maximum number of companies allowed by your license tier</li>
+                <li class="prohibited">Create multiple licenses to circumvent limits (one license per business entity)</li>
+            </ul>
+
+            <h3>3.2 License Enforcement</h3>
+            <p>The Software includes technical measures to enforce license limits:</p>
+            <ul>
+                <li>User count validation (max users per tier)</li>
+                <li>Company count validation (max companies per tier)</li>
+                <li>Hardware fingerprinting (prevents unauthorized transfers)</li>
+                <li>License expiration checks</li>
+                <li>Online activation requirement</li>
+            </ul>
+            <p><strong>Tampering with these measures violates this EULA and may result in immediate license termination.</strong></p>
+
+            <h2>4. Intellectual Property Rights</h2>
+
+            <h3>4.1 Ownership</h3>
+            <p>The Software is licensed, not sold. Licensor and its licensors retain all right, title, and interest in:</p>
+            <ul>
+                <li>Source code and object code</li>
+                <li>Algorithms and trade secrets</li>
+                <li>User interface design</li>
+                <li>Documentation</li>
+                <li>Trademarks and logos</li>
+                <li>Patents and copyrights</li>
+            </ul>
+
+            <h3>4.2 Your Data</h3>
+            <div class="highlight-box">
+                <h3>You Own Your Data</h3>
+                <p><strong>You retain all ownership rights to the data you create using the Software</strong>, including chart of accounts, transactions, customer and vendor information, invoices, bills, payments, reports, and custom data. Licensor does NOT claim ownership of your data and will NOT access it without your explicit permission.</p>
+            </div>
+
+            <h3>4.3 Trademarks</h3>
+            <p>"Accrua" and all related logos are trademarks of Accrua LLC. You may not use our trademarks without prior written permission.</p>
+
+            <h3>4.4 Feedback</h3>
+            <p>If you provide feedback, suggestions, or feature requests, Licensor may use them to improve the Software without obligation or compensation to you.</p>
+
+            <h2>5. Subscription & Payment</h2>
+
+            <h3>5.1 Trial Period</h3>
+            <p>Accrua offers a <strong>30-day free trial</strong> with full feature access. No credit card required. Trial licenses automatically expire after 30 days.</p>
+
+            <h3>5.2 Paid Subscriptions</h3>
+            <p>Continued use after the trial requires a paid subscription:</p>
+            <ul>
+                <li><strong>Annual:</strong> Billed annually on subscription anniversary</li>
+            </ul>
+
+            <h3>5.3 Payment Terms</h3>
+            <ul>
+                <li>Payment processed securely via Stripe, Inc.</li>
+                <li>Subscriptions automatically renew unless canceled</li>
+                <li>You authorize recurring charges to your payment method</li>
+                <li>Price changes require 30 days' notice</li>
+            </ul>
+
+            <h3>5.4 Late Payment</h3>
+            <p>If payment fails:</p>
+            <ul>
+                <li><strong>Grace period:</strong> 3 days to update payment method</li>
+                <li><strong>After 3 days:</strong> License suspended (read-only mode)</li>
+                <li><strong>After 15 days:</strong> License terminated</li>
+            </ul>
+
+            <h3>5.5 Refunds</h3>
+            <ul>
+                <li><strong>30-day money-back guarantee</strong> on first purchase</li>
+                <li>Pro-rated refunds on annual subscriptions (within 30 days of renewal)</li>
+                <li>No refunds for Terms violations</li>
+            </ul>
+
+            <h2>6. Term & Termination</h2>
+
+            <h3>6.1 License Term</h3>
+            <ul>
+                <li><strong>Trial:</strong> 30 days from activation</li>
+                <li><strong>Subscription:</strong> Annual, with automatic renewal</li>
+            </ul>
+
+            <h3>6.2 Termination by You</h3>
+            <p>You may terminate by:</p>
+            <ul>
+                <li>Canceling your subscription (access continues until end of billing period)</li>
+                <li>Uninstalling the Software</li>
+                <li>Emailing support@accrua.app</li>
+            </ul>
+
+            <h3>6.3 Termination by Us</h3>
+            <p>We may terminate immediately for:</p>
+            <ul>
+                <li>Non-payment</li>
+                <li>Violation of this EULA</li>
+                <li>Fraudulent activity</li>
+                <li>Illegal use</li>
+            </ul>
+
+            <h3>6.4 Effect of Termination</h3>
+            <p>Upon termination:</p>
+            <ul>
+                <li>Your license terminates immediately</li>
+                <li>You must cease all use and uninstall the Software</li>
+                <li>Your data remains accessible in read-only mode for 1 year</li>
+                <li>You may export your data within 30 days</li>
+                <li>Refunds (if applicable) processed according to Section 5.5</li>
+            </ul>
+
+            <h2>7. Data & Privacy</h2>
+
+            <h3>7.1 Data Storage</h3>
+            <ul>
+                <li><strong>Financial Data:</strong> Stored locally on your computer (PostgreSQL database)</li>
+                <li><strong>License Data:</strong> Stored on Licensor's secure servers (license keys, activation records)</li>
+            </ul>
+
+            <h3>7.2 Backups</h3>
+            <ul>
+                <li>Automatic daily backups to your local Documents folder</li>
+                <li>Optional encrypted backups (AES-256-GCM)</li>
+                <li>Pre-update safety backups</li>
+                <li>30-day retention policy (automatic cleanup)</li>
+            </ul>
+
+            <h3>7.3 Privacy</h3>
+            <p>Your use of the Software is subject to our <a href="/legal/privacy.html">Privacy Policy</a> (incorporated by reference). Key points:</p>
+            <ul>
+                <li>We do NOT access your financial data (stored locally)</li>
+                <li>We collect license activation data (email, hardware fingerprint)</li>
+                <li>We use Sentry.io for error tracking (anonymous)</li>
+                <li>We use Stripe for payment processing (PCI-compliant)</li>
+                <li>We do NOT sell your data</li>
+            </ul>
+
+            <h3>7.4 Data Export</h3>
+            <p>You may export your data at any time in CSV, Excel, PDF, or PostgreSQL backup formats. No fees charged.</p>
+
+            <h2>8. Warranties & Disclaimers</h2>
+
+            <h3>8.1 Limited Warranty</h3>
+            <p>Licensor warrants that the Software will perform substantially in accordance with the Documentation for 90 days from purchase. Your exclusive remedy for breach of this warranty is a full refund.</p>
+
+            <h3>8.2 Disclaimer of Warranties</h3>
+            <p><strong>EXCEPT AS EXPRESSLY PROVIDED ABOVE, THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.</strong></p>
+            <p>LICENSOR DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING:</p>
+            <ul>
+                <li>MERCHANTABILITY</li>
+                <li>FITNESS FOR A PARTICULAR PURPOSE</li>
+                <li>NON-INFRINGEMENT</li>
+                <li>ERROR-FREE OR UNINTERRUPTED OPERATION</li>
+                <li>ACCURACY OF RESULTS</li>
+            </ul>
+
+            <h3>8.3 No Accounting Advice</h3>
+            <p>The Software is a tool for recording financial transactions. <strong>IT IS NOT A SUBSTITUTE FOR PROFESSIONAL ACCOUNTING OR TAX ADVICE.</strong> Consult a licensed accountant or CPA for accounting guidance.</p>
+
+            <h2>9. Limitation of Liability</h2>
+
+            <h3>9.1 Exclusion of Damages</h3>
+            <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR SHALL NOT BE LIABLE FOR:</p>
+            <ul>
+                <li>INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES</li>
+                <li>LOSS OF PROFITS, REVENUE, OR BUSINESS OPPORTUNITIES</li>
+                <li>LOSS OF DATA (except as caused by gross negligence)</li>
+                <li>INTERRUPTION OF BUSINESS</li>
+                <li>COST OF SUBSTITUTE SOFTWARE</li>
+            </ul>
+
+            <h3>9.2 Maximum Liability Cap</h3>
+            <p>LICENSOR'S TOTAL LIABILITY FOR ALL CLAIMS SHALL NOT EXCEED THE AMOUNT YOU PAID IN THE 12 MONTHS PRECEDING THE CLAIM.</p>
+
+            <h3>9.3 Critical Use Disclaimer</h3>
+            <p>THE SOFTWARE IS NOT DESIGNED FOR USE IN HIGH-RISK ACTIVITIES WHERE FAILURE COULD LEAD TO DEATH, PERSONAL INJURY, OR SEVERE ENVIRONMENTAL DAMAGE. YOU ASSUME ALL RISK FOR SUCH USE.</p>
+
+            <h3>9.4 Essential Purpose</h3>
+            <p>Some jurisdictions do not allow exclusion of implied warranties or limitation of liability. If these laws apply to you, the above limitations may not apply, but Licensor's liability shall be limited to the extent permitted by law.</p>
+
+            <h2>10. Indemnification</h2>
+            <p>You agree to indemnify, defend, and hold harmless Licensor, its officers, directors, employees, and agents from any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising from:</p>
+            <ul>
+                <li>Your use of the Software</li>
+                <li>Your violation of this EULA</li>
+                <li>Your violation of any law or regulation</li>
+                <li>Infringement of third-party rights</li>
+            </ul>
+
+            <h2>11. Updates & Modifications</h2>
+
+            <h3>11.1 Software Updates</h3>
+            <p>Licensor may release updates to:</p>
+            <ul>
+                <li>Fix bugs and security vulnerabilities</li>
+                <li>Add new features</li>
+                <li>Improve performance</li>
+                <li>Ensure compatibility with new operating systems</li>
+            </ul>
+            <p>You agree to install updates promptly. Some updates may be required for continued use.</p>
+
+            <h3>11.2 EULA Modifications</h3>
+            <p>Licensor may modify this EULA by:</p>
+            <ul>
+                <li>Posting the updated EULA on our website</li>
+                <li>Notifying you via email or in-app notification</li>
+                <li>Requiring acceptance before continued use</li>
+            </ul>
+            <p>Your continued use after changes constitutes acceptance.</p>
+
+            <h2>12. Export Controls</h2>
+            <p>The Software may be subject to export control laws. You agree to comply with all applicable export and import laws and regulations. You may not export or re-export the Software to:</p>
+            <ul>
+                <li>Countries subject to U.S. trade embargoes</li>
+                <li>Individuals or entities on restricted party lists</li>
+                <li>For prohibited end uses (weapons development, etc.)</li>
+            </ul>
+
+            <h2>13. U.S. Government Rights</h2>
+            <p>If you are a U.S. government entity, the Software is "commercial computer software" and "commercial computer software documentation" as defined in FAR 12.212 and DFARS 227.7202. Use, duplication, and disclosure are subject to the terms of this EULA.</p>
+
+            <h2>14. Miscellaneous</h2>
+
+            <h3>14.1 Governing Law</h3>
+            <p>This EULA is governed by the laws of Virginia, United States, without regard to conflict of law principles.</p>
+
+            <h3>14.2 Jurisdiction</h3>
+            <p>Any disputes shall be resolved in the state or federal courts located in Fairfax County, Virginia. You consent to personal jurisdiction in these courts.</p>
+
+            <h3>14.3 Arbitration</h3>
+            <p>Any disputes arising from this EULA shall be resolved through binding arbitration in Fairfax Station, VA, except you may bring claims in small claims court.</p>
+
+            <h3>14.4 Entire Agreement</h3>
+            <p>This EULA, together with the <a href="/legal/terms.html">Terms of Service</a> and <a href="/legal/privacy.html">Privacy Policy</a>, constitutes the entire agreement and supersedes all prior agreements.</p>
+
+            <h3>14.5 Severability</h3>
+            <p>If any provision is found unenforceable, the remaining provisions continue in full force.</p>
+
+            <h3>14.6 Waiver</h3>
+            <p>Failure to enforce any provision does not waive the right to enforce it later.</p>
+
+            <h3>14.7 Assignment</h3>
+            <p>You may not assign this EULA without written consent. Licensor may assign to any successor or affiliate.</p>
+
+            <h3>14.8 Force Majeure</h3>
+            <p>Licensor is not liable for delays or failures due to causes beyond reasonable control (natural disasters, war, terrorism, etc.).</p>
+
+            <h3>14.9 Notices</h3>
+            <p>Notices must be sent to:</p>
+            <ul>
+                <li><strong>Licensor:</strong> legal@accrua.app</li>
+                <li><strong>You:</strong> Email address on file</li>
+            </ul>
+
+            <h2>15. Contact Information</h2>
+            <p><strong>Accrua LLC</strong><br>
+            Email: legal@accrua.app<br>
+            Support: support@accrua.app<br>
+            Address: 7607 Rustle Ridge Court, Fairfax Station, VA<br>
+            Phone: 703-951-7484</p>
+
+            <h2>16. Acceptance</h2>
+            <div class="warning-box">
+                <p><strong>BY INSTALLING OR USING ACCRUA, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS EULA, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS.</strong></p>
+                <p style="margin-top: 12px;"><strong>IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.</strong></p>
+            </div>
+
+            <p><strong>Installation Acceptance:</strong> During installation, you will be presented with this EULA and asked to accept by clicking "I Agree" or similar button. If you do not accept, installation will not proceed.</p>
+
+            <p><strong>First-Run Acceptance:</strong> Upon first launch, you will be asked to confirm acceptance of this EULA. If you decline, the Software will not activate.</p>
+
+            <p style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--text-medium);">
+                © 2025 Accrua LLC. All rights reserved.<br>
+                <strong>Accrua</strong> is a trademark of Accrua LLC.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/legal/eula.html">EULA</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>

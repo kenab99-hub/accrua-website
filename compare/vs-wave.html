@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua vs Wave comparison. When 'free' isn't really free. Professional features, data ownership, and 12-year price lock.">
+    <title>Accrua vs Wave - Compare Accounting Software</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; --success: #10b981; --danger: #ef4444; --warning: #f59e0b; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 60px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .warning-banner { background: var(--warning); color: var(--text-dark); padding: 20px; text-align: center; font-size: 18px; font-weight: 600; }
+
+        .content-section { padding: 80px 24px; max-width: 1000px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .comparison-table { width: 100%; border-collapse: collapse; margin: 40px 0; }
+        .comparison-table th, .comparison-table td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--border); }
+        .comparison-table th { font-weight: 600; background: var(--bg-light); }
+        .comparison-table th:first-child { width: 40%; }
+        .comparison-table .check { color: var(--success); font-weight: 700; }
+        .comparison-table .x { color: var(--danger); font-weight: 700; }
+        .comparison-table .partial { color: var(--warning); font-weight: 700; }
+        .comparison-table .highlight { background: rgba(37, 99, 235, 0.05); }
+
+        .price-comparison { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin: 40px 0; }
+        .price-card { background: var(--bg-light); border-radius: 16px; padding: 32px; text-align: center; }
+        .price-card.winner { border: 2px solid var(--secondary); background: rgba(5, 150, 105, 0.05); }
+        .price-card h3 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+        .price-card .price { font-size: 48px; font-weight: 800; color: var(--text-dark); }
+        .price-card .price span { font-size: 18px; font-weight: 500; color: var(--text-medium); }
+        .price-card .details { font-size: 14px; color: var(--text-medium); margin-top: 12px; }
+        .winner-badge { background: var(--secondary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; display: inline-block; margin-bottom: 12px; }
+
+        .hidden-costs { background: #fef3c7; border-radius: 16px; padding: 32px; margin: 40px 0; }
+        .hidden-costs h3 { font-size: 22px; font-weight: 700; margin-bottom: 16px; color: #92400e; }
+        .hidden-costs ul { margin: 0; padding-left: 24px; }
+        .hidden-costs li { font-size: 15px; color: #92400e; margin-bottom: 12px; }
+
+        .reasons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 40px 0; }
+        .reason { background: var(--bg-light); border-radius: 12px; padding: 24px; }
+        .reason h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+        .reason p { font-size: 14px; color: var(--text-medium); margin: 0; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .price-comparison, .reasons { grid-template-columns: 1fr; } .comparison-table { font-size: 14px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/compare/" class="active">Compare</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Accrua vs Wave</h1>
+        <p>Wave is "free" - but is it really? When your business depends on accounting software, free has hidden costs.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try Accrua Free</a>
+    </section>
+
+    <div class="warning-banner">
+        "Free" software means you're the product. Your data pays for their service.
+    </div>
+
+    <section class="content-section">
+        <h2>The True Cost of "Free"</h2>
+        <p>Wave offers free accounting software. Sounds great, right? But there's a catch. Wave makes money through payment processing fees and payroll services. They also use your data for analytics and advertising. When you don't pay for a product, you become the product.</p>
+
+        <div class="hidden-costs">
+            <h3>Wave's Hidden Costs</h3>
+            <ul>
+                <li><strong>Payment Processing:</strong> 2.9% + $0.60 per transaction (higher than Stripe's 2.9% + $0.30)</li>
+                <li><strong>Payroll:</strong> Starting at $35/month + $6/employee - that's $492+/year</li>
+                <li><strong>No Data Export:</strong> Limited ability to take your data elsewhere</li>
+                <li><strong>Ads & Upsells:</strong> Constant prompts to use paid services</li>
+                <li><strong>Data Usage:</strong> Your business data used for analytics and partnerships</li>
+            </ul>
+        </div>
+
+        <div class="price-comparison">
+            <div class="price-card winner">
+                <span class="winner-badge">YOU OWN YOUR DATA</span>
+                <h3>Accrua</h3>
+                <div class="price">$299<span>/year</span></div>
+                <div class="details">Desktop app - your data stays local<br>12-year price lock</div>
+            </div>
+            <div class="price-card">
+                <h3>Wave</h3>
+                <div class="price">$0<span></span></div>
+                <div class="details">"Free" - Cloud-only<br>Your data pays for the service</div>
+            </div>
+        </div>
+
+        <h2>Feature Comparison</h2>
+        <table class="comparison-table">
+            <tr>
+                <th>Feature</th>
+                <th>Accrua</th>
+                <th>Wave</th>
+            </tr>
+            <tr>
+                <td>Basic Accounting</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Invoicing</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Expense Tracking</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Financial Reports</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>Desktop App (Local Data)</strong></td>
+                <td class="check">✓</td>
+                <td class="x">✗ (Cloud only)</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>Data Ownership</strong></td>
+                <td class="check">✓ (100% yours)</td>
+                <td class="partial">⚠ (Limited export)</td>
+            </tr>
+            <tr>
+                <td>Multi-Currency</td>
+                <td class="check">✓ (15+ currencies)</td>
+                <td class="partial">⚠ (Limited)</td>
+            </tr>
+            <tr>
+                <td>Multi-Company</td>
+                <td class="check">✓ (Pro+)</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr>
+                <td>Time Tracking</td>
+                <td class="check">✓ (Pro+)</td>
+                <td class="x">✗</td>
+            </tr>
+            <tr>
+                <td>Inventory Management</td>
+                <td class="check">✓ (Pro+)</td>
+                <td class="x">✗</td>
+            </tr>
+            <tr>
+                <td>Bank Reconciliation</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>No Ads or Upsells</strong></td>
+                <td class="check">✓</td>
+                <td class="x">✗</td>
+            </tr>
+            <tr class="highlight">
+                <td><strong>12-Year Price Lock</strong></td>
+                <td class="check">✓</td>
+                <td class="x">✗</td>
+            </tr>
+        </table>
+
+        <h2>When Wave Makes Sense</h2>
+        <p>Let's be fair: if you're a brand new freelancer with a few invoices a month and zero budget, Wave can work. It handles basic bookkeeping, and free is free.</p>
+
+        <h2>When Accrua Makes Sense</h2>
+        <div class="reasons">
+            <div class="reason">
+                <h3>You Value Data Privacy</h3>
+                <p>Your financial data stays on your computer. We never see your transactions, customers, or revenue numbers. Wave stores everything on their servers.</p>
+            </div>
+            <div class="reason">
+                <h3>You Need Advanced Features</h3>
+                <p>Time tracking, inventory, recurring billing, multi-currency - Wave doesn't have these. Accrua does.</p>
+            </div>
+            <div class="reason">
+                <h3>You Want to Avoid Lock-In</h3>
+                <p>With Accrua, your data is in a standard database on your machine. Export anytime. Wave makes leaving difficult.</p>
+            </div>
+            <div class="reason">
+                <h3>You're a Professional</h3>
+                <p>$299/year is about $0.82/day. For a real business, that's nothing. What's your time worth dealing with Wave's limitations?</p>
+            </div>
+        </div>
+
+        <h2>The Bottom Line</h2>
+        <p>Wave is fine for hobby businesses and side gigs. But if your business is serious - if you need professional features, data control, and software you can rely on for years - the $299/year investment in Accrua pays for itself in peace of mind.</p>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready for Professional Accounting?</h2>
+        <p>Start your free 30-day trial. No credit card required. See what $0.82/day gets you.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/pricing.html" class="btn btn-outline btn-large">See Pricing</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/legal/privacy.html">Privacy</a> | <a href="/legal/terms.html">Terms</a> | <a href="/contact.html">Contact</a></p>
+        <p style="margin-top: 12px; font-size: 11px;">Wave is a registered trademark of Wave Financial Inc. Accrua is not affiliated with Wave.</p>
+    </footer>
+</body>
+</html>

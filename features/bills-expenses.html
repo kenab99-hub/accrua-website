@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accrua Bills & Expenses - Track what you owe, manage vendor payments, and keep expenses organized. Never miss a payment or lose a receipt.">
+    <title>Bills & Expenses - Accrua | Track Payables & Spending</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2563eb; --primary-dark: #1d4ed8; --secondary: #059669; --bg-light: #f9fafb; --text-dark: #1f2937; --text-medium: #4b5563; --text-light: #6b7280; --border: #e5e7eb; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--text-dark); line-height: 1.6; }
+        nav { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; padding: 0 24px; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 72px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { text-decoration: none; color: var(--text-medium); font-weight: 500; font-size: 15px; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .nav-cta { display: flex; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-outline { background: transparent; color: var(--text-dark); border: 1px solid var(--border); }
+        .btn-large { padding: 16px 32px; font-size: 17px; }
+
+        .hero { padding: 140px 24px 80px; background: linear-gradient(180deg, var(--bg-light) 0%, white 100%); text-align: center; }
+        .hero-icon { font-size: 64px; margin-bottom: 24px; }
+        .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-medium); max-width: 700px; margin: 0 auto 32px; }
+
+        .content-section { padding: 80px 24px; max-width: 900px; margin: 0 auto; }
+        .content-section h2 { font-size: 32px; font-weight: 700; margin-bottom: 20px; }
+        .content-section p { font-size: 17px; color: var(--text-medium); margin-bottom: 20px; line-height: 1.8; }
+
+        .two-column { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; margin: 40px 0; }
+        .column { background: var(--bg-light); border-radius: 16px; padding: 32px; }
+        .column h3 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+        .column ul { margin: 0; padding-left: 20px; }
+        .column li { font-size: 14px; color: var(--text-medium); margin-bottom: 10px; }
+
+        .cta-section { padding: 80px 24px; text-align: center; background: var(--bg-light); }
+        .cta-section h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+        .cta-section p { font-size: 18px; color: var(--text-medium); margin-bottom: 32px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; }
+
+        footer { background: var(--text-dark); color: white; padding: 40px 24px; text-align: center; }
+        footer p { font-size: 13px; color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 32px; } .two-column { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Accrua</a>
+            <div class="nav-links">
+                <a href="/features/" class="active">Features</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/about.html">About</a>
+            </div>
+            <div class="nav-cta">
+                <a href="/download.html" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-icon">📋</div>
+        <h1>Bills & Expenses</h1>
+        <p>Know what you owe and when it's due. Enter vendor bills, track expenses, and manage cash flow with complete visibility into your payables.</p>
+        <a href="/download.html" class="btn btn-primary btn-large">Try It Free</a>
+    </section>
+
+    <section class="content-section">
+        <h2>The Other Side of Accounting</h2>
+        <p>Invoices are about money coming in. Bills and expenses are about money going out. Accrua tracks both sides of your cash flow, so you always know where you stand financially.</p>
+
+        <div class="two-column">
+            <div class="column">
+                <h3>Bills (Accounts Payable)</h3>
+                <ul>
+                    <li>Enter bills from vendors</li>
+                    <li>Track due dates and payment terms</li>
+                    <li>Schedule payments</li>
+                    <li>Record partial payments</li>
+                    <li>See A/P aging by vendor</li>
+                    <li>Multi-currency vendor bills</li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Expenses</h3>
+                <ul>
+                    <li>Record direct expenses</li>
+                    <li>Categorize by expense type</li>
+                    <li>Attach receipts and notes</li>
+                    <li>Track by project or customer</li>
+                    <li>Reimbursable expense tracking</li>
+                    <li>Credit card reconciliation</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>Bills vs. Expenses</h2>
+        <p><strong>Bills</strong> are payables - money you owe to vendors but haven't paid yet. They create a liability on your books and affect your accounts payable balance.</p>
+        <p><strong>Expenses</strong> are direct payments - money that's already left your account. Use these for immediate purchases, credit card charges, and cash payments.</p>
+
+        <h2>Cash Flow Visibility</h2>
+        <p>See upcoming payments at a glance. Accrua shows bills due this week, next week, and beyond. Plan your cash flow knowing exactly what's coming. Never be surprised by a payment deadline.</p>
+
+        <h2>Vendor Management</h2>
+        <p>Keep all vendor information in one place. Contact details, payment terms, purchase history. When you enter a bill, select the vendor and their default terms apply automatically.</p>
+
+        <h2>Automatic Accounting</h2>
+        <p>When you enter a bill, Accrua automatically:</p>
+        <ul style="margin: 20px 0 20px 24px;">
+            <li style="margin-bottom: 12px;">Debits the expense or asset account</li>
+            <li style="margin-bottom: 12px;">Credits accounts payable</li>
+            <li style="margin-bottom: 12px;">Updates vendor balance</li>
+        </ul>
+        <p>When you pay the bill:</p>
+        <ul style="margin: 20px 0 20px 24px;">
+            <li style="margin-bottom: 12px;">Debits accounts payable</li>
+            <li style="margin-bottom: 12px;">Credits your bank account</li>
+            <li style="margin-bottom: 12px;">Marks bill as paid</li>
+        </ul>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Track Your Payables?</h2>
+        <p>Start your free 30-day trial. Bills and expense tracking included in all plans.</p>
+        <div class="cta-buttons">
+            <a href="/download.html" class="btn btn-primary btn-large">Start Free Trial</a>
+            <a href="/features/" class="btn btn-outline btn-large">See All Features</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Accrua. All rights reserved. | <a href="/features/">Features</a> | <a href="/pricing.html">Pricing</a> | <a href="/contact.html">Contact</a></p>
+    </footer>
+</body>
+</html>
